@@ -1,22 +1,5 @@
 [
   {
-    "id": "sosnowska-slg",
-    "title": "Monika Sosnowska: Weight of Matter",
-    "venue": "South London Gallery",
-    "scene": "art",
-    "date": "2026-09-10",
-    "endDate": "2026-11-22",
-    "time": null,
-    "url": "https://www.southlondongallery.org/exhibitions/monika-sosnowska-weight-of-matter/",
-    "blurb": "Modernist steel and concrete twisted into hanging tangles across both SLG buildings, plus her paper maquettes shown in London for the first time. Post-communist architecture with the stuffing knocked out.",
-    "tags": [
-      "exhibition",
-      "sculpture",
-      "architecture"
-    ],
-    "price": "free"
-  },
-  {
     "id": "liz-larner-hard-line-to-bend-camden-art-centre",
     "title": "Liz Larner: A hard line to bend",
     "venue": "Camden Art Centre",
@@ -66,41 +49,6 @@
       "sound"
     ],
     "price": "£6"
-  },
-  {
-    "id": "mohammad-alfaraj-delfina-foundation",
-    "title": "Mohammad Alfaraj: The heart is a bird's nest, the brain is a spider web",
-    "venue": "Delfina Foundation",
-    "scene": "art",
-    "date": "2026-09-29",
-    "endDate": "2026-11-22",
-    "time": null,
-    "url": "https://www.delfinafoundation.com/whats-on/mohammad-alfaraj-the-heart-is-a-birds-nest-the-brain-is-a-spider-web/",
-    "blurb": "Former resident returns to Delfina's townhouse to imagine home as an ecosystem where insects and plants count as family. Domestic setting, used properly for once.",
-    "tags": [
-      "exhibition",
-      "installation",
-      "ecology"
-    ],
-    "price": null
-  },
-  {
-    "id": "imogen-stidworthy-skydde-matts-gallery",
-    "title": "Imogen Stidworthy: Skydde",
-    "venue": "Matt's Gallery",
-    "scene": "art",
-    "date": "2026-09-30",
-    "endDate": "2026-11-22",
-    "time": null,
-    "url": "https://www.mattsgallery.org/exhibitions/imogen-stidworthy-",
-    "blurb": "Three years filming a Swedish therapeutic group practice, broken into zones of structure, sound, video and bronze, with six artists' audio guides leading you through. Listening as a full body sport.",
-    "tags": [
-      "exhibition",
-      "installation",
-      "sound",
-      "video"
-    ],
-    "price": null
   },
   {
     "id": "contreras-lomas-gasworks",
@@ -496,172 +444,6 @@
     "price": "free"
   },
   {
-    "id": "jimi-tenor-band-cafe-oto",
-    "title": "Jimi Tenor Band: Two-Day Residency",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-20",
-    "endDate": "2026-11-21",
-    "time": null,
-    "url": "https://www.cafeoto.co.uk/events/jimi-tenor-band-two-day-residency/",
-    "blurb": "The Finnish saxophone and flute eccentric settles in for two nights of his band's cosmic Afro-funk and analogue weirdness.",
-    "tags": [
-      "jazz",
-      "funk",
-      "electronic"
-    ],
-    "price": null
-  },
-  {
-    "id": "pity-party-ica",
-    "title": "pity party: Michelangelo Miccolis and nick von kleist",
-    "venue": "ICA",
-    "scene": "words",
-    "date": "2026-11-20",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/exhibitions/autumn-knight-pity-party",
-    "blurb": "A performance staged alongside Autumn Knight's show. Expect awkwardness as method.",
-    "tags": [
-      "performance",
-      "live-art"
-    ],
-    "price": null
-  },
-  {
-    "id": "girl-walks-home-hitcher-rio",
-    "title": "Category H: A Girl Walks Home Alone at Night + The Hitcher",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-20",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2403298",
-    "blurb": "A Persian-language vampire western chased by Rutger Hauer on the road. Category H does the double bill properly.",
-    "tags": [
-      "horror",
-      "double-bill"
-    ],
-    "price": null
-  },
-  {
-    "id": "filipinana-rio",
-    "title": "Filipiñana + Q&A",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-20",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3122763",
-    "blurb": "Rafael Manuel's slow-burn Philippine golf-course drama, with a Q&A.",
-    "tags": [
-      "philippines",
-      "arthouse",
-      "q-and-a"
-    ],
-    "price": null
-  },
-  {
-    "id": "haunted-landscape-fortean-conway-hall",
-    "title": "The Haunted Landscape: Magic, Fairies and Old Gods",
-    "venue": "Conway Hall",
-    "scene": "words",
-    "date": "2026-11-21",
-    "endDate": null,
-    "time": "10:00",
-    "url": "https://www.conwayhall.org.uk/whats-on/event/the-haunted-landscape-magic-fairies-and-old-gods/",
-    "blurb": "London Fortean Society all-dayer with Ronald Hutton on the Horned God, Francis Young on fairies, Marion Gibson on witch hunts and Simon Costin of the Museum of Witchcraft. Bring a packed lunch and an open mind.",
-    "tags": [
-      "folklore",
-      "fortean",
-      "all-day"
-    ],
-    "price": "£23"
-  },
-  {
-    "id": "raven-nest-waiting-room",
-    "title": "Raven's Nest: This Eternal Decay, Social Youth Cult, Nothing New",
-    "venue": "The Waiting Room",
-    "scene": "music",
-    "date": "2026-11-21",
-    "endDate": null,
-    "time": "20:00",
-    "url": "https://wegottickets.com/f/22577",
-    "blurb": "Gothic and post-punk bill for the black-clad.",
-    "tags": [
-      "goth",
-      "post-punk"
-    ],
-    "price": null
-  },
-  {
-    "id": "blue-velvet-pcc",
-    "title": "Blue Velvet",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-21",
-    "endDate": null,
-    "time": "20:25",
-    "url": "https://princecharlescinema.com/seasons-events/",
-    "blurb": "Lynch's suburban severed-ear nightmare, as part of the David Lynch Forever season. Still the best argument for never following a stranger home.",
-    "tags": [
-      "lynch",
-      "neo-noir",
-      "cult"
-    ],
-    "price": "£11.50 / £14.50"
-  },
-  {
-    "id": "pans-labyrinth-35mm-rio",
-    "title": "Little White Lies: Pan's Labyrinth on 35mm",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-22",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2967676",
-    "blurb": "Del Toro's Spanish Civil War fairy tale, projected on film at the Dalston picture palace. Mud, mandrakes and a very bad Captain Vidal.",
-    "tags": [
-      "35mm",
-      "fantasy",
-      "del-toro"
-    ],
-    "price": null
-  },
-  {
-    "id": "nova-ghost-transmission-cafe-oto",
-    "title": "Nova Ghost Transmission + Ekstasis + Proteus + Katie Shannon",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-22",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/nova-ghost-transmission/",
-    "blurb": "A Sunday bill of transmissions from somewhere slightly off the dial, with Katie Shannon also showing at Goldsmiths CCA this season.",
-    "tags": [
-      "experimental",
-      "electronic",
-      "live"
-    ],
-    "price": "£15 (£13 adv)"
-  },
-  {
-    "id": "edward-said-between-worlds-rio",
-    "title": "London Palestine Film Festival: Edward Said, Between Worlds",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-22",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2928011",
-    "blurb": "Portrait of the critic and thinker, shown as part of the festival.",
-    "tags": [
-      "documentary",
-      "palestine"
-    ],
-    "price": null
-  },
-  {
     "id": "dakhabrakha-union-chapel",
     "title": "DakhaBrakha",
     "venue": "Union Chapel",
@@ -865,6 +647,23 @@
     "price": "sold out"
   },
   {
+    "id": "emily-wilson-polly-barton-lrb",
+    "title": "Emily Wilson & Polly Barton: Crossing the Wine Dark Sea",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2026-11-24",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/emily-wilson-polly-barton-crossing-the-wine-dark-sea-tickets-2002999985877",
+    "blurb": "The Odyssey's translator in conversation with translator Polly Barton. Sold out at time of checking.",
+    "tags": [
+      "translation",
+      "classics",
+      "conversation"
+    ],
+    "price": null
+  },
+  {
     "id": "tamas-gaskill-book-of-mysteries-london-review-bookshop",
     "title": "Rebecca Tamás & Malcolm Gaskill: The Book of Mysteries",
     "venue": "London Review Bookshop",
@@ -1016,6 +815,23 @@
     "price": "£1.45"
   },
   {
+    "id": "land-of-canaan-rio",
+    "title": "London Palestine Film Festival: Land of Canaan",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-11-26",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2928033",
+    "blurb": "A West Bank farmer builds a movement to protect ancient olive groves from agribusiness and settlement. Part of the London Palestine Film Festival.",
+    "tags": [
+      "documentary",
+      "palestine",
+      "festival"
+    ],
+    "price": null
+  },
+  {
     "id": "london-international-animation-festival-barbican",
     "title": "London International Animation Festival 2026",
     "venue": "Barbican Cinema",
@@ -1115,6 +931,23 @@
       "experimental"
     ],
     "price": "£19 (£17 adv)"
+  },
+  {
+    "id": "unsound-london-ica",
+    "title": "Unsound London at the ICA",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2026-11-27",
+    "endDate": "2026-11-28",
+    "time": null,
+    "url": "https://www.ica.art/live/unsound-festival-ica",
+    "blurb": "The second and third days of Unsound's three day residency of live music, experimental sound and talks.",
+    "tags": [
+      "festival",
+      "electronic",
+      "experimental"
+    ],
+    "price": null
   },
   {
     "id": "sonic-cinema-daichi-saito-ica",
@@ -1219,6 +1052,23 @@
     "price": "£12 (£10 adv)"
   },
   {
+    "id": "maybe-tomorrow-arabic-cinema-club-rio",
+    "title": "Arabic Cinema Club: Maybe Tomorrow + Q&A",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-11-28",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3032819",
+    "blurb": "A portrait of a woman carrying her father's story, followed by a Q&A with the directors.",
+    "tags": [
+      "documentary",
+      "arabic",
+      "q-and-a"
+    ],
+    "price": null
+  },
+  {
     "id": "quality-sounds-oto",
     "title": "Quality Sounds Ltd: Loraine James + Ecka Mordecai + The Sleeves",
     "venue": "Cafe OTO",
@@ -1234,6 +1084,22 @@
       "experimental"
     ],
     "price": "£19 (£17 adv)"
+  },
+  {
+    "id": "jack-wyllie-ica",
+    "title": "Jack Wyllie",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2026-11-29",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/live/jack-wyllie",
+    "blurb": "A Sunday live set at the ICA, listed on the venue's live programme. Check the page for details and tickets.",
+    "tags": [
+      "live",
+      "experimental"
+    ],
+    "price": null
   },
   {
     "id": "jennifer-walshe-tomomi-adachi-cafe-oto",
@@ -1337,6 +1203,23 @@
     "price": "£16 (£14 adv)"
   },
   {
+    "id": "silence-equals-death-rio",
+    "title": "World AIDS Day: Silence = Death",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3060737",
+    "blurb": "A documentary on 1980s AIDS activism, with the Rio's own campaign history folded in, presented with Pink Palace and the Goethe Institut.",
+    "tags": [
+      "documentary",
+      "queer",
+      "activism"
+    ],
+    "price": null
+  },
+  {
     "id": "jean-francois-stevenin-season-ica",
     "title": "Jean-Francois Stevenin: Jurassic Man",
     "venue": "ICA",
@@ -1404,6 +1287,23 @@
     "price": "sold out"
   },
   {
+    "id": "santa-sangre-pink-palace-rio",
+    "title": "Pink Palace: Santa Sangre",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/",
+    "blurb": "Jodorowsky's circus-bred fever dream of mutilation and maternal devotion, in the Rio's queer cult strand.",
+    "tags": [
+      "jodorowsky",
+      "cult",
+      "surreal"
+    ],
+    "price": null
+  },
+  {
     "id": "lips-to-moon-oto",
     "title": "From the Lips to the Moon",
     "venue": "Cafe OTO",
@@ -1419,6 +1319,23 @@
       "vocals"
     ],
     "price": "£16 (£14 adv)"
+  },
+  {
+    "id": "esther-anderson-retrospective-rio",
+    "title": "Esther Anderson Retrospective",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-04",
+    "endDate": "2026-12-13",
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3121931",
+    "blurb": "Opens with her directorial debut Two Gentleman Sharing, then rarities including Mystery Movie, Bob Marley: The Making of a Legend and A Warm December with a Q&A.",
+    "tags": [
+      "retrospective",
+      "black-british",
+      "rarities"
+    ],
+    "price": null
   },
   {
     "id": "lord-of-the-rings-trilogy-35mm-pcc",
@@ -1506,6 +1423,23 @@
     "price": "free"
   },
   {
+    "id": "bashu-little-stranger-rio",
+    "title": "Cinema Tehran: Bashu the Little Stranger",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3184076",
+    "blurb": "Bahram Beyzai's celebrated film about a boy who finds refuge in a northern village during the Iran-Iraq war. Persian with English subtitles.",
+    "tags": [
+      "iranian",
+      "classic",
+      "drama"
+    ],
+    "price": null
+  },
+  {
     "id": "charles-hayward-residency-oto",
     "title": "Charles Hayward: Two-Day Residency",
     "venue": "Cafe OTO",
@@ -1556,6 +1490,23 @@
       "rare"
     ],
     "price": "£8"
+  },
+  {
+    "id": "loading-ica",
+    "title": "Loading...",
+    "venue": "ICA",
+    "scene": "words",
+    "date": "2026-12-11",
+    "endDate": "2026-12-13",
+    "time": null,
+    "url": "https://www.ica.art/talks/loading",
+    "blurb": "Three days of talks, performances, readings, screenings and music about the future of art, culture and institutions.",
+    "tags": [
+      "talks",
+      "performance",
+      "institutions"
+    ],
+    "price": null
   },
   {
     "id": "christmas-pyjama-party-pcc",
