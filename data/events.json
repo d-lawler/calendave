@@ -360,24 +360,6 @@
     "price": null
   },
   {
-    "id": "prince-achmed-live-score-pcc",
-    "title": "The Adventures of Prince Achmed with Live Score",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-11",
-    "endDate": "2026-11-25",
-    "time": null,
-    "url": "https://princecharlescinema.com/film/31617529/the-adventures-of-prince-achmed",
-    "blurb": "Lotte Reiniger's 1926 silhouette animation, the oldest surviving animated feature, with Hugo Max on live score. Two Wednesday evenings only.",
-    "tags": [
-      "live-score",
-      "silent",
-      "animation",
-      "archive"
-    ],
-    "price": null
-  },
-  {
     "id": "the-odyssey-70mm-pcc",
     "title": "The Odyssey in 70mm",
     "venue": "Prince Charles Cinema",
@@ -444,91 +426,6 @@
     "price": "free"
   },
   {
-    "id": "dakhabrakha-union-chapel",
-    "title": "DakhaBrakha",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-11-23",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://unionchapel.org.uk/whats-on/dakhabrakha",
-    "blurb": "Ukrainian ethno-chaos quartet in towering fur hats, doing polyphonic folk with a beat.",
-    "tags": [
-      "folk",
-      "world",
-      "polyphony"
-    ],
-    "price": null
-  },
-  {
-    "id": "yi-yi-pcc",
-    "title": "Yi Yi",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-23",
-    "endDate": null,
-    "time": "20:10",
-    "url": "https://princecharlescinema.com/seasons-events/ed-yang",
-    "blurb": "Edward Yang's Taipei family epic, among the finest films of its decade. Patient, devastating and funnier than its reputation.",
-    "tags": [
-      "taiwan",
-      "edward-yang",
-      "drama"
-    ],
-    "price": null
-  },
-  {
-    "id": "daisies-rio",
-    "title": "Rio Film Feminists: Daisies",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-23",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2967696",
-    "blurb": "Vera Chytilova's Czech New Wave collage of two girls eating the world, and then some.",
-    "tags": [
-      "czech-new-wave",
-      "feminist",
-      "surreal"
-    ],
-    "price": null
-  },
-  {
-    "id": "kologo-shabaka-oto",
-    "title": "Kologo + Shabaka + Dan Nicholls + drums (two names withheld)",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-23",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/23-nov-26/",
-    "blurb": "A Ghanaian kologo player returns to OTO with Shabaka on flute and sax, Dan Nicholls on keys and a drummer, two of the names kept secret for contractual reasons. A mystery bill on a Monday, which is rather the point.",
-    "tags": [
-      "jazz",
-      "west-african",
-      "improvisation"
-    ],
-    "price": "£20 (£18 adv)"
-  },
-  {
-    "id": "sonic-support-eco-abbas-zahedi-studio-voltaire",
-    "title": "Abbas Zahedi, SONIC SUPPORT: ECO Performance",
-    "venue": "Royal Trinity Hospice (Studio Voltaire)",
-    "scene": "words",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "18:30",
-    "url": "https://studiovoltaire.org/whats-on/abbas-zahedi-sonic-support-eco-viviana-caro-bill-daggs-tom-harris/",
-    "blurb": "Abbas Zahedi's Extracorporeal Orchestra improvises on grief and care in a hospice's Mulberry Room, for staff, patients and visitors alike. Free, booking essential, and not one for chatter.",
-    "tags": [
-      "live-art",
-      "sound",
-      "care"
-    ],
-    "price": "free"
-  },
-  {
     "id": "andrius-arutiunian-they-tried-to-count-us-hayward",
     "title": "Andrius Arutiunian: They Tried to Count Us",
     "venue": "Hayward Gallery, HENI Project Space",
@@ -546,23 +443,6 @@
     "price": "free"
   },
   {
-    "id": "wax-discovery-television-bees-ica",
-    "title": "LOST FUTURES: Wax, Or the Discovery of Television Among the Bees",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "18:30",
-    "url": "https://www.ica.art/films/lost-futures-wax-or-the-discovery-of-television-among-the-bees",
-    "blurb": "David Blair's 1991 cyberpunk bee mythology, the first film ever streamed online, shown from VHS for its 35th birthday. Bootlegs on sale.",
-    "tags": [
-      "cult",
-      "experimental",
-      "vhs"
-    ],
-    "price": null
-  },
-  {
     "id": "nan-goldin-you-never-did-anything-wrong-hayward",
     "title": "Nan Goldin: You Never Did Anything Wrong",
     "venue": "Hayward Gallery",
@@ -578,258 +458,6 @@
       "film"
     ],
     "price": "£19"
-  },
-  {
-    "id": "thief-pcc",
-    "title": "Thief",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://princecharlescinema.com/seasons-events/",
-    "blurb": "Michael Mann's neon-slicked safecracker study with a Tangerine Dream score, opening the PCC's Mann season. James Caan at his most coiled.",
-    "tags": [
-      "michael-mann",
-      "crime",
-      "synth-score"
-    ],
-    "price": "£11.50 / £14.50"
-  },
-  {
-    "id": "short-film-about-love-rio",
-    "title": "Kino Polonia: A Short Film About Love",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3003051",
-    "blurb": "Kieslowski's Dekalog spin-off about a voyeur and the woman across the courtyard.",
-    "tags": [
-      "polish",
-      "kieslowski"
-    ],
-    "price": null
-  },
-  {
-    "id": "okse-oto",
-    "title": "ØKSE: Savannah Harris, Mette Rasmussen, Val Jeanty, Petter Eldh",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/okse/",
-    "blurb": "Experimental jazz supergroup with drums, sax, electronics and bass-plus-sampler. Improvisation with a hip-hop lean.",
-    "tags": [
-      "jazz",
-      "improv",
-      "electronics"
-    ],
-    "price": "£20 (£18 adv)"
-  },
-  {
-    "id": "wilson-barton-lrb",
-    "title": "Emily Wilson & Polly Barton: Crossing the Wine Dark Sea",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/emily-wilson-polly-barton-crossing-the-wine-dark-sea-tickets-2002999985877",
-    "blurb": "The Odyssey's most celebrated recent translator talks to a translator of Japanese about what gets lost and found at sea. Sold out, so try the returns.",
-    "tags": [
-      "translation",
-      "literature",
-      "talk"
-    ],
-    "price": "sold out"
-  },
-  {
-    "id": "emily-wilson-polly-barton-lrb",
-    "title": "Emily Wilson & Polly Barton: Crossing the Wine Dark Sea",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-11-24",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/emily-wilson-polly-barton-crossing-the-wine-dark-sea-tickets-2002999985877",
-    "blurb": "The Odyssey's translator in conversation with translator Polly Barton. Sold out at time of checking.",
-    "tags": [
-      "translation",
-      "classics",
-      "conversation"
-    ],
-    "price": null
-  },
-  {
-    "id": "tamas-gaskill-book-of-mysteries-london-review-bookshop",
-    "title": "Rebecca Tamás & Malcolm Gaskill: The Book of Mysteries",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-11-25",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/rebecca-tamas-malcolm-gaskill-the-book-of-mysteries-tickets-2002713629377",
-    "blurb": "The poet of WITCH and the historian of England's witch trials compare notes on the unexplained. Bloomsbury's most respectable seance.",
-    "tags": [
-      "talk",
-      "books",
-      "witchcraft"
-    ],
-    "price": "£10"
-  },
-  {
-    "id": "on-becoming-screening-talk-ica",
-    "title": "On Becoming: Screening and Talk",
-    "venue": "ICA",
-    "scene": "words",
-    "date": "2026-11-25",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/talks/on-becoming-screening-talk",
-    "blurb": "A screening followed by discussion at the ICA.",
-    "tags": [
-      "talk",
-      "film"
-    ],
-    "price": null
-  },
-  {
-    "id": "strangeness-of-jazz-oto",
-    "title": "Strangeness of Jazz with Edward George and Mariam Rezaei: Cecil",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-25",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/strangeness-of-jazz-november-26/",
-    "blurb": "The monthly listening session for jazz at its most peculiar, this time devoted to Cecil.",
-    "tags": [
-      "jazz",
-      "listening",
-      "talk"
-    ],
-    "price": "£14 (£12 adv)"
-  },
-  {
-    "id": "unsound-london-night-one-ica",
-    "title": "Unsound London: Lorenzo Senni, RP Boo & Gary Gwadera, Aleksandra Słyż",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.ica.art/live/unsound-ica-1",
-    "blurb": "Kraków's Unsound opens its ICA residency with Senni's pointillist trance, RP Boo splicing Chicago footwork with Polish oberek (dancers from both traditions included) and Słyż premiering Ruins.",
-    "tags": [
-      "electronics",
-      "footwork",
-      "festival"
-    ],
-    "price": "£25"
-  },
-  {
-    "id": "lates-not-done-yet-wellcome-collection",
-    "title": "Wellcome Collection Lates: Not Done Yet",
-    "venue": "Wellcome Collection",
-    "scene": "words",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://wellcomecollection.org/events/wellcome-collection-lates-not-done-yet",
-    "blurb": "A late night of performance, film, talks and workshops on care and activism in the ongoing HIV response, made with Positive East. Free but ticketed, first come first served.",
-    "tags": [
-      "museum-late",
-      "performance",
-      "activism"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "solve-along-a-murder-she-wrote-pcc",
-    "title": "Solve-Along-A Murder She Wrote",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "20:45",
-    "url": "https://princecharlescinema.com/seasons-events/solve-murd",
-    "blurb": "The PCC's audience participation treatment applied to Jessica Fletcher. Shout your theories at the screen and be wrong in company.",
-    "tags": [
-      "sing-along",
-      "tv",
-      "interactive"
-    ],
-    "price": "£16"
-  },
-  {
-    "id": "blade-runner-final-cut-pcc",
-    "title": "Blade Runner: The Final Cut",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "12:45",
-    "url": "https://princecharlescinema.com/seasons-events/blade-runn",
-    "blurb": "Rain, neon and replicants, in the cut Ridley Scott finally approved.",
-    "tags": [
-      "sci-fi",
-      "neo-noir"
-    ],
-    "price": null
-  },
-  {
-    "id": "46000-fibres-oto",
-    "title": "Infinite Expanse presents: 46,000 Fibres + Megabasse + Alex Howard",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/infinite-expanse-46000-fibres/",
-    "blurb": "An Infinite Expanse bill of drone and electronic texture. Bring ear protection and patience.",
-    "tags": [
-      "electronic",
-      "experimental",
-      "drone"
-    ],
-    "price": "£20 (£17 adv)"
-  },
-  {
-    "id": "lrb-45s-listening-bar",
-    "title": "LRB 45s Listening Bar",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/lrb-45s-listening-bar-tickets-2004652989054",
-    "blurb": "A bookshop turns listening bar: bring the 7-inch singles, hear them loud and argue about them. Cheap at the price of a single.",
-    "tags": [
-      "vinyl",
-      "listening",
-      "social"
-    ],
-    "price": "£1.45"
-  },
-  {
-    "id": "land-of-canaan-rio",
-    "title": "London Palestine Film Festival: Land of Canaan",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-26",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2928033",
-    "blurb": "A West Bank farmer builds a movement to protect ancient olive groves from agribusiness and settlement. Part of the London Palestine Film Festival.",
-    "tags": [
-      "documentary",
-      "palestine",
-      "festival"
-    ],
-    "price": null
   },
   {
     "id": "london-international-animation-festival-barbican",
@@ -1102,6 +730,23 @@
     "price": null
   },
   {
+    "id": "we-the-hated-rio",
+    "title": "We, The Hated + Q&A",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-11-29",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2926139",
+    "blurb": "Documentary on Just Stop Oil followed by a Q&A.",
+    "tags": [
+      "documentary",
+      "activism",
+      "q-and-a"
+    ],
+    "price": null
+  },
+  {
     "id": "jennifer-walshe-tomomi-adachi-cafe-oto",
     "title": "Jennifer Walshe / Tomomi Adachi + Jackson Burton",
     "venue": "Cafe OTO",
@@ -1220,6 +865,23 @@
     "price": null
   },
   {
+    "id": "good-days-smut-press-rio",
+    "title": "World AIDS Day: Good Days, an evening with Smut Press",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2998499",
+    "blurb": "A World AIDS Day evening with Smut Press.",
+    "tags": [
+      "queer",
+      "archive",
+      "event"
+    ],
+    "price": null
+  },
+  {
     "id": "jean-francois-stevenin-season-ica",
     "title": "Jean-Francois Stevenin: Jurassic Man",
     "venue": "ICA",
@@ -1233,6 +895,22 @@
       "director-season",
       "french",
       "rare"
+    ],
+    "price": null
+  },
+  {
+    "id": "christmas-late-shopping-lrb-1202",
+    "title": "Christmas Late Shopping",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2026-12-02",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.eventbrite.co.uk/e/christmas-late-shopping-tickets-2004586065885",
+    "blurb": "An evening of gift-buying among the shelves of Bloomsbury, for those who consider a book a personality.",
+    "tags": [
+      "books",
+      "shopping"
     ],
     "price": null
   },
@@ -1300,6 +978,23 @@
       "jodorowsky",
       "cult",
       "surreal"
+    ],
+    "price": null
+  },
+  {
+    "id": "celia-paul-marina-warner-lrb",
+    "title": "Celia Paul & Marina Warner: Objects of Desire",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/celia-paul-marina-warner-objects-of-desire-tickets-2003287062531",
+    "blurb": "The painter and the mythographer on things we want too much. Sold out at time of checking.",
+    "tags": [
+      "books",
+      "art",
+      "conversation"
     ],
     "price": null
   },
@@ -1440,6 +1135,22 @@
     "price": null
   },
   {
+    "id": "pozi-velcro-flats-rio",
+    "title": "Velcro Flats presents POZI",
+    "venue": "Rio Cinema",
+    "scene": "art",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": "12:30",
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2949897",
+    "blurb": "Daytime show running 12.30pm to 6pm.",
+    "tags": [
+      "queer",
+      "event"
+    ],
+    "price": null
+  },
+  {
     "id": "charles-hayward-residency-oto",
     "title": "Charles Hayward: Two-Day Residency",
     "venue": "Cafe OTO",
@@ -1470,6 +1181,37 @@
       "free-jazz",
       "improv",
       "residency"
+    ],
+    "price": null
+  },
+  {
+    "id": "100-sunset-rio",
+    "title": "100 Sunset + Intro",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3210171",
+    "blurb": "Screening with an introduction.",
+    "tags": [
+      "world-cinema"
+    ],
+    "price": null
+  },
+  {
+    "id": "pink-ulysses-pink-palace-rio",
+    "title": "Pink Palace: Pink Ulysses",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-10",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/Home",
+    "blurb": "Pink Palace, the queer lo-fi film club, on its Thursday slot.",
+    "tags": [
+      "queer",
+      "film-club"
     ],
     "price": null
   },
@@ -1560,6 +1302,22 @@
     "price": "£27 (£15 members)"
   },
   {
+    "id": "weathering-with-you-rio",
+    "title": "Japanese Film Club: Weathering With You",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2891306",
+    "blurb": "Shinkai rain-soaked anime in the monthly Japanese Film Club.",
+    "tags": [
+      "anime",
+      "film-club"
+    ],
+    "price": null
+  },
+  {
     "id": "company-2026-oto",
     "title": "COMPANY 2026 (for Derek Bailey)",
     "venue": "Cafe OTO",
@@ -1594,6 +1352,108 @@
     "price": "sold out"
   },
   {
+    "id": "elizabeth-david-exile-warburg",
+    "title": "Elizabeth David and ... Exile",
+    "venue": "The Warburg Institute",
+    "scene": "words",
+    "date": "2026-12-14",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://warburg.sas.ac.uk/news-events/events/elizabeth-david-exile-claudia-roden-yasmine-seale",
+    "blurb": "Claudia Roden and Yasmine Seale on food, displacement and the cookery writer, presented by the LRB.",
+    "tags": [
+      "food",
+      "talk",
+      "history"
+    ],
+    "price": null
+  },
+  {
+    "id": "london-sacred-harp-oto",
+    "title": "London Sacred Harp",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-15",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/london-sacred-harp-dec-2026/",
+    "blurb": "Shape-note hymn singing with no audience, just a hollow square of voices going at full volume. Participation is the point.",
+    "tags": [
+      "folk",
+      "choral",
+      "participatory"
+    ],
+    "price": "£14 (£12 adv)"
+  },
+  {
+    "id": "sly-family-drone-meat-strap-oto",
+    "title": "Sly & The Family Drone + Meat Strap",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-16",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/sly-the-family-drone-meat-strap/",
+    "blurb": "Communal noise rituals from Sly & The Family Drone, which tend to end with the audience playing something. Meat Strap supply the warm-up.",
+    "tags": [
+      "noise",
+      "improv",
+      "live"
+    ],
+    "price": "£17 (£15 adv)"
+  },
+  {
+    "id": "dj-scotch-egg-residency-oto",
+    "title": "Baba Yaga's Hut: DJ Scotch Egg Residency",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-18",
+    "endDate": "2026-12-20",
+    "time": null,
+    "url": "https://www.cafeoto.co.uk/events/baba-yagas-hut-dj-scotch-egg-2026/",
+    "blurb": "Three days of DJ Scotch Egg, the gabber-meets-8-bit chaos merchant, installed in OTO.",
+    "tags": [
+      "electronic",
+      "residency",
+      "chiptune"
+    ],
+    "price": null
+  },
+  {
+    "id": "contagious-oto",
+    "title": "CONTAGIOUS + Alan Wilkinson / Steve Noble / John Edwards",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-21",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/contagious/",
+    "blurb": "Electronics trio Ercklentz, Neumann and Suzuki, followed by a saxophone and rhythm section trio that does not do quiet.",
+    "tags": [
+      "improv",
+      "electronic",
+      "free-jazz"
+    ],
+    "price": "£15 (£13 adv)"
+  },
+  {
+    "id": "black-christmas-song-cycle-oto",
+    "title": "Art Terry's Black Christmas Song Cycle",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-22",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/black-christmas-song-cycle-26/",
+    "blurb": "A seasonal song cycle for people who find tinsel suspicious.",
+    "tags": [
+      "songs",
+      "seasonal",
+      "experimental"
+    ],
+    "price": "£16 (£14 adv)"
+  },
+  {
     "id": "2001-a-space-odyssey-70mm-pcc",
     "title": "2001: A Space Odyssey in 70mm",
     "venue": "Prince Charles Cinema",
@@ -1607,6 +1467,39 @@
       "70mm",
       "kubrick",
       "sci-fi"
+    ],
+    "price": null
+  },
+  {
+    "id": "hot-house-lrb",
+    "title": "Sam Johnson-Schlee & Phineas Harper: Hot House",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-01-14",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/sam-johnson-schlee-phineas-harper-hot-house-tickets-2005266823048",
+    "blurb": "Architecture writers on the greenhouse as a building type.",
+    "tags": [
+      "architecture",
+      "books",
+      "talk"
+    ],
+    "price": null
+  },
+  {
+    "id": "sleep-gate-lrb",
+    "title": "Sylvia Legris & Richard Scott: Sleep Gate",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-01-20",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/sylvia-legris-richard-scott-sleep-gate-tickets-2005291483809",
+    "blurb": "Two poets read from the borderland between waking and not.",
+    "tags": [
+      "poetry",
+      "reading"
     ],
     "price": null
   }
