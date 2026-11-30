@@ -34,23 +34,6 @@
     "price": null
   },
   {
-    "id": "autumn-knight-ica",
-    "title": "Autumn Knight: I Can't Complain",
-    "venue": "ICA",
-    "scene": "art",
-    "date": "2026-09-29",
-    "endDate": "2026-11-29",
-    "time": null,
-    "url": "https://www.ica.art/exhibitions/autumn-knight",
-    "blurb": "A balloon canopy and a sound piece built from people's everyday irritations, in the New York performer's first major UK show. Finally, an exhibition about moaning, in London.",
-    "tags": [
-      "exhibition",
-      "performance",
-      "sound"
-    ],
-    "price": "£6"
-  },
-  {
     "id": "contreras-lomas-gasworks",
     "title": "Paloma Contreras Lomas: Disco Inferno",
     "venue": "Gasworks",
@@ -86,6 +69,23 @@
     "price": "free"
   },
   {
+    "id": "wakaliga-chisenhale",
+    "title": "Wakaliga Uganda: new commission",
+    "venue": "Chisenhale Gallery",
+    "scene": "art",
+    "date": "2026-10-02",
+    "endDate": "2026-12-06",
+    "time": null,
+    "url": "https://chisenhale.org.uk/",
+    "blurb": "The Wakaliwood studio premieres a newly commissioned film on the warrior Kibuuka Omumbaale. Ugandan no-budget action cinema meets the London commission circuit, the autumn's most improbable opening.",
+    "tags": [
+      "exhibition",
+      "opening",
+      "film"
+    ],
+    "price": "free"
+  },
+  {
     "id": "wakaliga-uganda-chisenhale",
     "title": "Wakaliga Uganda: Kibuuka Omumbaale",
     "venue": "Chisenhale Gallery",
@@ -103,19 +103,19 @@
     "price": "free"
   },
   {
-    "id": "wakaliga-chisenhale",
-    "title": "Wakaliga Uganda: new commission",
-    "venue": "Chisenhale Gallery",
+    "id": "katherine-hubbard-great-room-studio-voltaire",
+    "title": "Katherine Hubbard: The Great Room",
+    "venue": "Studio Voltaire",
     "scene": "art",
-    "date": "2026-10-02",
-    "endDate": "2026-12-06",
+    "date": "2026-10-07",
+    "endDate": "2027-01-10",
     "time": null,
-    "url": "https://chisenhale.org.uk/",
-    "blurb": "The Wakaliwood studio premieres a newly commissioned film on the warrior Kibuuka Omumbaale. Ugandan no-budget action cinema meets the London commission circuit, the autumn's most improbable opening.",
+    "url": "https://studiovoltaire.org/whats-on/katherine-hubbard-the-great-room/",
+    "blurb": "Five years of caring for her mother through a degenerative brain disease, rendered as big black and white photographs, sightline-blocking walls and contact prints made together on the paper. Quietly devastating.",
     "tags": [
       "exhibition",
-      "opening",
-      "film"
+      "photography",
+      "installation"
     ],
     "price": "free"
   },
@@ -138,19 +138,18 @@
     "price": null
   },
   {
-    "id": "katherine-hubbard-great-room-studio-voltaire",
-    "title": "Katherine Hubbard: The Great Room",
-    "venue": "Studio Voltaire",
+    "id": "justin-caguiat-change-ringing-serpentine",
+    "title": "Justin Caguiat: Change Ringing",
+    "venue": "Serpentine South Gallery",
     "scene": "art",
-    "date": "2026-10-07",
+    "date": "2026-10-08",
     "endDate": "2027-01-10",
     "time": null,
-    "url": "https://studiovoltaire.org/whats-on/katherine-hubbard-the-great-room/",
-    "blurb": "Five years of caring for her mother through a degenerative brain disease, rendered as big black and white photographs, sightline-blocking walls and contact prints made together on the paper. Quietly devastating.",
+    "url": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/",
+    "blurb": "Hazy, densely worked painting from the Filipino-American artist, named after the mathematical English art of bell ringing. Kensington Gardens in winter is the right light for it.",
     "tags": [
       "exhibition",
-      "photography",
-      "installation"
+      "painting"
     ],
     "price": "free"
   },
@@ -170,22 +169,6 @@
       "archive"
     ],
     "price": null
-  },
-  {
-    "id": "justin-caguiat-change-ringing-serpentine",
-    "title": "Justin Caguiat: Change Ringing",
-    "venue": "Serpentine South Gallery",
-    "scene": "art",
-    "date": "2026-10-08",
-    "endDate": "2027-01-10",
-    "time": null,
-    "url": "https://www.serpentinegalleries.org/whats-on/justin-caguiat-change-ringing/",
-    "blurb": "Hazy, densely worked painting from the Filipino-American artist, named after the mathematical English art of bell ringing. Kensington Gardens in winter is the right light for it.",
-    "tags": [
-      "exhibition",
-      "painting"
-    ],
-    "price": "free"
   },
   {
     "id": "rebecca-warren-there-will-be-another-you-maureen-paley",
@@ -235,24 +218,6 @@
       "director-season",
       "season",
       "classic"
-    ],
-    "price": null
-  },
-  {
-    "id": "william-greaves-season-barbican",
-    "title": "I Am Furious Black: The Films of William Greaves",
-    "venue": "Barbican Cinema",
-    "scene": "cinema",
-    "date": "2026-10-21",
-    "endDate": "2026-11-28",
-    "time": null,
-    "url": "https://www.barbican.org.uk/whats-on/2026/series/i-am-furious-black-the-films-of-william-greaves",
-    "blurb": "A full survey of the Black Journal pioneer, built around both Symbiopsychotaxiplasm films, with Souls of Sin and Miracle in Harlem on 35mm on 3 Nov.",
-    "tags": [
-      "director-season",
-      "archive",
-      "documentary",
-      "35mm"
     ],
     "price": null
   },
@@ -360,22 +325,6 @@
     "price": null
   },
   {
-    "id": "the-odyssey-70mm-pcc",
-    "title": "The Odyssey in 70mm",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-11",
-    "endDate": "2026-11-28",
-    "time": null,
-    "url": "https://princecharlescinema.com/film/31617485/the-odyssey",
-    "blurb": "Nolan's Homeric blockbuster in 70mm on the Leicester Square screen, which is exactly how he would want you to see it. Nine dates through November.",
-    "tags": [
-      "70mm",
-      "new-release"
-    ],
-    "price": null
-  },
-  {
     "id": "pereda-season-ica",
     "title": "Between the Lines: Films by Nicolás Pereda",
     "venue": "ICA",
@@ -477,23 +426,6 @@
     "price": null
   },
   {
-    "id": "oneman-plastician-venue-mot",
-    "title": "Oneman + Plastician",
-    "venue": "Venue MOT",
-    "scene": "music",
-    "date": "2026-11-27",
-    "endDate": null,
-    "time": "23:00",
-    "url": "https://songkick.com/concerts/43322874-oneman-at-venue-mot",
-    "blurb": "Two of the selectors who joined the dots between grime, dubstep and garage on pirate radio, together in a room built for exactly that pressure.",
-    "tags": [
-      "club",
-      "grime",
-      "dubstep"
-    ],
-    "price": null
-  },
-  {
     "id": "muppet-christmas-carol-sing-along-pcc",
     "title": "The Muppet Christmas Carol Sing-Along",
     "venue": "Prince Charles Cinema",
@@ -508,243 +440,6 @@
       "christmas"
     ],
     "price": "£18.50"
-  },
-  {
-    "id": "lambchop-night-one-union-chapel",
-    "title": "An Evening with Lambchop (Night One)",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-11-27",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://unionchapel.org.uk/whats-on/an-evening-with-lambchop-night-one",
-    "blurb": "Kurt Wagner's Nashville outfit, long since drifted from country into hushed chamber strangeness. A fine fit for a chapel.",
-    "tags": [
-      "alt-country",
-      "chamber",
-      "electronics"
-    ],
-    "price": null
-  },
-  {
-    "id": "category-h-malatesta-final-destination-rio",
-    "title": "Category H: Malatesta's Carnival of Blood + Final Destination 3",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-27",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2817671",
-    "blurb": "Late night horror double bill from the Rio's Category H strand. Carnival slasher obscurity first, rollercoaster fatalism second.",
-    "tags": [
-      "horror",
-      "double-feature",
-      "late-night"
-    ],
-    "price": null
-  },
-  {
-    "id": "lewis-x-lewis-oto",
-    "title": "LEWIS x LEWIS: Klara Lewis / Nik Colk Void + Graham Lewis trio",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-27",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/lewis-x-lewis/",
-    "blurb": "Two Lewis projects in one night: Klara Lewis with Nik Colk Void, then Wire's Graham Lewis in a trio with Margaret Fiedler McGinnis and Kenichi Iwasa.",
-    "tags": [
-      "electronic",
-      "post-punk",
-      "experimental"
-    ],
-    "price": "£19 (£17 adv)"
-  },
-  {
-    "id": "unsound-london-ica",
-    "title": "Unsound London at the ICA",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-11-27",
-    "endDate": "2026-11-28",
-    "time": null,
-    "url": "https://www.ica.art/live/unsound-festival-ica",
-    "blurb": "The second and third days of Unsound's three day residency of live music, experimental sound and talks.",
-    "tags": [
-      "festival",
-      "electronic",
-      "experimental"
-    ],
-    "price": null
-  },
-  {
-    "id": "sonic-cinema-daichi-saito-ica",
-    "title": "Sonic Cinema: Daichi Saito",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://www.ica.art/films/sonic-cinema-daichi-saito",
-    "blurb": "Three hand processed abstract landscape films projected from the artist's own 35mm prints, with Saito in conversation after.",
-    "tags": [
-      "35mm",
-      "experimental",
-      "artist-film"
-    ],
-    "price": null
-  },
-  {
-    "id": "studio-ghibli-all-nighter-pcc",
-    "title": "Studio Ghibli All-Nighter",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "23:00",
-    "url": "https://princecharlescinema.com/film/12010080/studio-ghibli-allnighter",
-    "blurb": "Totoro, Kiki, Howl, Mononoke and Spirited Away, subtitled, 565 minutes until breakfast. Bring a catbus pillow.",
-    "tags": [
-      "all-nighter",
-      "marathon",
-      "anime"
-    ],
-    "price": "from £20"
-  },
-  {
-    "id": "matt-johnson-marathon-pcc",
-    "title": "The Films of Matt Johnson Marathon",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "23:45",
-    "url": "https://princecharlescinema.com/film/31617549/the-films-of-matt-johnson-marathon",
-    "blurb": "The Dirties to Blackberry to Nirvanna the Band the Show the Movie, back to back overnight. A rare chance to binge Canada's most committed prankster auteur.",
-    "tags": [
-      "all-nighter",
-      "marathon",
-      "director-season"
-    ],
-    "price": "from £20"
-  },
-  {
-    "id": "something-wicked-rave-rio",
-    "title": "Something Wicked This Way Comes: a folk + cosmic horror rave",
-    "venue": "Rio Cinema",
-    "scene": "music",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "23:30",
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2861239",
-    "blurb": "A self-described heretical multimedia rave: dark folk to trip-hop black metal live, then jungle, gabber and grime DJs, with horror footage as visuals. Dream Emulator Soundsystem handles the damage.",
-    "tags": [
-      "rave",
-      "folk-horror",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "lambchop-night-two-union-chapel",
-    "title": "An Evening with Lambchop: Night Two",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://unionchapel.org.uk/whats-on/an-evening-with-lambchop-night-two",
-    "blurb": "Kurt Wagner and company make slow, wry, beautifully wrecked country-soul under a pitched roof. Second of two nights.",
-    "tags": [
-      "alt-country",
-      "songwriting",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "mushaira-oto",
-    "title": "the87press present Mushaira: Nathaniel Mackey (online) + Elaine Mitchener + more",
-    "venue": "Cafe OTO",
-    "scene": "words",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/the87press-present-mushaira-nov-26/",
-    "blurb": "An evening of poetry and sound with Nathaniel Mackey beaming in, Elaine Mitchener live and a pop-up kitchen. Poetry with a rhythm section of opinions.",
-    "tags": [
-      "poetry",
-      "jazz",
-      "performance"
-    ],
-    "price": "£12 (£10 adv)"
-  },
-  {
-    "id": "maybe-tomorrow-arabic-cinema-club-rio",
-    "title": "Arabic Cinema Club: Maybe Tomorrow + Q&A",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-28",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3032819",
-    "blurb": "A portrait of a woman carrying her father's story, followed by a Q&A with the directors.",
-    "tags": [
-      "documentary",
-      "arabic",
-      "q-and-a"
-    ],
-    "price": null
-  },
-  {
-    "id": "quality-sounds-oto",
-    "title": "Quality Sounds Ltd: Loraine James + Ecka Mordecai + The Sleeves",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-29",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/quality-sounds-ltd/",
-    "blurb": "Loraine James brings her fractured, tender electronics to a Quality Sounds bill, with Ecka Mordecai and The Sleeves in support.",
-    "tags": [
-      "electronic",
-      "idm",
-      "experimental"
-    ],
-    "price": "£19 (£17 adv)"
-  },
-  {
-    "id": "jack-wyllie-ica",
-    "title": "Jack Wyllie",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-11-29",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/live/jack-wyllie",
-    "blurb": "A Sunday live set at the ICA, listed on the venue's live programme. Check the page for details and tickets.",
-    "tags": [
-      "live",
-      "experimental"
-    ],
-    "price": null
-  },
-  {
-    "id": "we-the-hated-rio",
-    "title": "We, The Hated + Q&A",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-29",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2926139",
-    "blurb": "Documentary on Just Stop Oil followed by a Q&A.",
-    "tags": [
-      "documentary",
-      "activism",
-      "q-and-a"
-    ],
-    "price": null
   },
   {
     "id": "jennifer-walshe-tomomi-adachi-cafe-oto",
@@ -764,19 +459,18 @@
     "price": "£16"
   },
   {
-    "id": "summer-of-soul-rio",
-    "title": "Fashion in Film: Summer of Soul",
-    "venue": "Rio Cinema",
+    "id": "lethal-weapon-alt-xmas-pcc",
+    "title": "Lethal Weapon",
+    "venue": "Prince Charles Cinema",
     "scene": "cinema",
     "date": "2026-11-30",
     "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3032684",
-    "blurb": "Questlove's Harlem Cultural Festival film, viewed through its clothes.",
+    "time": "20:30",
+    "url": "https://princecharlescinema.com/seasons-events/altxmas",
+    "blurb": "Alt. Xmas: a Christmas film in which things explode.",
     "tags": [
-      "documentary",
-      "music",
-      "fashion"
+      "christmas",
+      "action"
     ],
     "price": null
   },
@@ -798,69 +492,19 @@
     "price": null
   },
   {
-    "id": "lethal-weapon-alt-xmas-pcc",
-    "title": "Lethal Weapon",
-    "venue": "Prince Charles Cinema",
+    "id": "summer-of-soul-rio",
+    "title": "Fashion in Film: Summer of Soul",
+    "venue": "Rio Cinema",
     "scene": "cinema",
     "date": "2026-11-30",
     "endDate": null,
-    "time": "20:30",
-    "url": "https://princecharlescinema.com/seasons-events/altxmas",
-    "blurb": "Alt. Xmas: a Christmas film in which things explode.",
-    "tags": [
-      "christmas",
-      "action"
-    ],
-    "price": null
-  },
-  {
-    "id": "long-day-closes-funeral-parade-pcc",
-    "title": "Funeral Parade presents The Long Day Closes",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": "18:15",
-    "url": "https://princecharlescinema.com/seasons-events/queer-film",
-    "blurb": "Terence Davies' sublime memory-film of 1950s Liverpool, via the Funeral Parade queer film society.",
-    "tags": [
-      "terence-davies",
-      "queer",
-      "british"
-    ],
-    "price": null
-  },
-  {
-    "id": "hodgkinson-kamura-oto",
-    "title": "Tim Hodgkinson & Atsuko Kamura with Eddie Prévost, Zheng Hao + Zhuyang Liu",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/tim-hodgkinson-atsuko-kamura/",
-    "blurb": "The Henry Cow founder meets AMM's Eddie Prévost and friends for a night of improvisation across generations.",
-    "tags": [
-      "improv",
-      "avant-rock",
-      "experimental"
-    ],
-    "price": "£16 (£14 adv)"
-  },
-  {
-    "id": "silence-equals-death-rio",
-    "title": "World AIDS Day: Silence = Death",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-01",
-    "endDate": null,
     "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3060737",
-    "blurb": "A documentary on 1980s AIDS activism, with the Rio's own campaign history folded in, presented with Pink Palace and the Goethe Institut.",
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3032684",
+    "blurb": "Questlove's Harlem Cultural Festival film, viewed through its clothes.",
     "tags": [
       "documentary",
-      "queer",
-      "activism"
+      "music",
+      "fashion"
     ],
     "price": null
   },
@@ -882,19 +526,53 @@
     "price": null
   },
   {
-    "id": "jean-francois-stevenin-season-ica",
-    "title": "Jean-Francois Stevenin: Jurassic Man",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-12-02",
-    "endDate": "2026-12-19",
-    "time": null,
-    "url": "https://www.ica.art/films/jean-francois-stevenin-jurassic-man",
-    "blurb": "The French character actor's own small, wild run of directing work, rarely screened in the UK.",
+    "id": "hodgkinson-kamura-oto",
+    "title": "Tim Hodgkinson & Atsuko Kamura with Eddie Prévost, Zheng Hao + Zhuyang Liu",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/tim-hodgkinson-atsuko-kamura/",
+    "blurb": "The Henry Cow founder meets AMM's Eddie Prévost and friends for a night of improvisation across generations.",
     "tags": [
-      "director-season",
-      "french",
-      "rare"
+      "improv",
+      "avant-rock",
+      "experimental"
+    ],
+    "price": "£16 (£14 adv)"
+  },
+  {
+    "id": "long-day-closes-funeral-parade-pcc",
+    "title": "Funeral Parade presents The Long Day Closes",
+    "venue": "Prince Charles Cinema",
+    "scene": "cinema",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": "18:15",
+    "url": "https://princecharlescinema.com/seasons-events/queer-film",
+    "blurb": "Terence Davies' sublime memory-film of 1950s Liverpool, via the Funeral Parade queer film society.",
+    "tags": [
+      "terence-davies",
+      "queer",
+      "british"
+    ],
+    "price": null
+  },
+  {
+    "id": "silence-equals-death-rio",
+    "title": "World AIDS Day: Silence = Death",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-01",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3060737",
+    "blurb": "A documentary on 1980s AIDS activism, with the Rio's own campaign history folded in, presented with Pink Palace and the Goethe Institut.",
+    "tags": [
+      "documentary",
+      "queer",
+      "activism"
     ],
     "price": null
   },
@@ -915,18 +593,53 @@
     "price": null
   },
   {
-    "id": "tale-of-winter-pcc",
-    "title": "A Tale of Winter",
-    "venue": "Prince Charles Cinema",
+    "id": "jean-francois-stevenin-season-ica",
+    "title": "Jean-Francois Stevenin: Jurassic Man",
+    "venue": "ICA",
+    "scene": "cinema",
+    "date": "2026-12-02",
+    "endDate": "2026-12-19",
+    "time": null,
+    "url": "https://www.ica.art/films/jean-francois-stevenin-jurassic-man",
+    "blurb": "The French character actor's own small, wild run of directing work, rarely screened in the UK.",
+    "tags": [
+      "director-season",
+      "french",
+      "rare"
+    ],
+    "price": null
+  },
+  {
+    "id": "celia-paul-marina-warner-lrb",
+    "title": "Celia Paul & Marina Warner: Objects of Desire",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/celia-paul-marina-warner-objects-of-desire-tickets-2003287062531",
+    "blurb": "The painter and the mythographer on things we want too much. Sold out at time of checking.",
+    "tags": [
+      "books",
+      "art",
+      "conversation"
+    ],
+    "price": null
+  },
+  {
+    "id": "filipiniana-close-up",
+    "title": "Filipiñana",
+    "venue": "Close-Up Film Centre",
     "scene": "cinema",
     "date": "2026-12-03",
     "endDate": null,
-    "time": "18:15",
-    "url": "https://princecharlescinema.com/seasons-events/ericrohmer",
-    "blurb": "Rohmer's romance of missed connections and stubborn faith.",
+    "time": "20:15",
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/filipi-ana",
+    "blurb": "Rafael Manuel's deadpan golf-club allegory of class and power in the Philippines, screened as part of the Histoires du cinéma series.",
     "tags": [
-      "rohmer",
-      "french"
+      "drama",
+      "philippines",
+      "histoires-du-cinema"
     ],
     "price": null
   },
@@ -965,6 +678,23 @@
     "price": "sold out"
   },
   {
+    "id": "poetry-slam-final-genesis",
+    "title": "Genesis Poetry Slam 2026 Final",
+    "venue": "Genesis Cinema",
+    "scene": "words",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.genesiscinema.co.uk/event/92613",
+    "blurb": "The year's monthly heat winners go head to head in the Mile End cinema's slam final. Doors 18:30.",
+    "tags": [
+      "poetry",
+      "slam",
+      "live"
+    ],
+    "price": null
+  },
+  {
     "id": "santa-sangre-pink-palace-rio",
     "title": "Pink Palace: Santa Sangre",
     "venue": "Rio Cinema",
@@ -982,19 +712,69 @@
     "price": null
   },
   {
-    "id": "celia-paul-marina-warner-lrb",
-    "title": "Celia Paul & Marina Warner: Objects of Desire",
-    "venue": "London Review Bookshop",
-    "scene": "words",
+    "id": "tale-of-winter-pcc",
+    "title": "A Tale of Winter",
+    "venue": "Prince Charles Cinema",
+    "scene": "cinema",
     "date": "2026-12-03",
     "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/celia-paul-marina-warner-objects-of-desire-tickets-2003287062531",
-    "blurb": "The painter and the mythographer on things we want too much. Sold out at time of checking.",
+    "time": "18:15",
+    "url": "https://princecharlescinema.com/seasons-events/ericrohmer",
+    "blurb": "Rohmer's romance of missed connections and stubborn faith.",
     "tags": [
-      "books",
-      "art",
-      "conversation"
+      "rohmer",
+      "french"
+    ],
+    "price": null
+  },
+  {
+    "id": "wuthering-heights-screentalk-barbican",
+    "title": "Wuthering Heights + ScreenTalk",
+    "venue": "Barbican Cinema",
+    "scene": "cinema",
+    "date": "2026-12-03",
+    "endDate": null,
+    "time": "18:20",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/wuthering-heights-screentalk",
+    "blurb": "A screening of the Brontë adaptation followed by a ScreenTalk, for those who like their moors with commentary.",
+    "tags": [
+      "talk",
+      "adaptation",
+      "screentalk"
+    ],
+    "price": null
+  },
+  {
+    "id": "brian-bilston-union-chapel",
+    "title": "Brian Bilston: How to Lay an Egg with a Horse Inside",
+    "venue": "Union Chapel",
+    "scene": "words",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": "18:30",
+    "url": "https://unionchapel.org.uk/whats-on/brian-bilston--how-to-lay-an-egg-with-a-horse-inside",
+    "blurb": "The Poet Laureate of Twitter delivers puns and palindromes to a pew-bound audience.",
+    "tags": [
+      "poetry",
+      "comedy",
+      "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "esther-anderson-retrospective-rio",
+    "title": "Esther Anderson Retrospective",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-04",
+    "endDate": "2026-12-13",
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3121931",
+    "blurb": "Opens with her directorial debut Two Gentleman Sharing, then rarities including Mystery Movie, Bob Marley: The Making of a Legend and A Warm December with a Q&A.",
+    "tags": [
+      "retrospective",
+      "black-british",
+      "rarities"
     ],
     "price": null
   },
@@ -1016,19 +796,36 @@
     "price": "£16 (£14 adv)"
   },
   {
-    "id": "esther-anderson-retrospective-rio",
-    "title": "Esther Anderson Retrospective",
-    "venue": "Rio Cinema",
+    "id": "stranger-than-paradise-close-up",
+    "title": "Stranger Than Paradise",
+    "venue": "Close-Up Film Centre",
     "scene": "cinema",
     "date": "2026-12-04",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3121931",
-    "blurb": "Opens with her directorial debut Two Gentleman Sharing, then rarities including Mystery Movie, Bob Marley: The Making of a Legend and A Warm December with a Q&A.",
+    "endDate": null,
+    "time": "20:15",
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/stranger-than-paradise",
+    "blurb": "Jarmusch's black and white landmark of doing nothing in New York, Cleveland and Florida, still the best advert for boredom.",
     "tags": [
-      "retrospective",
-      "black-british",
-      "rarities"
+      "jarmusch",
+      "indie",
+      "histoires-du-cinema"
+    ],
+    "price": null
+  },
+  {
+    "id": "film-ist-close-up",
+    "title": "Film ist. 1-6",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/film-ist",
+    "blurb": "Gustav Deutsch's found-footage compendium assembling a century of cinema's earliest images into a single, bewitching essay.",
+    "tags": [
+      "found-footage",
+      "essay",
+      "experimental"
     ],
     "price": null
   },
@@ -1067,6 +864,40 @@
     "price": "£20 (£17 adv)"
   },
   {
+    "id": "tim-key-union-chapel",
+    "title": "Live At The Chapel with Tim Key",
+    "venue": "Union Chapel",
+    "scene": "words",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": "18:30",
+    "url": "https://unionchapel.org.uk/whats-on/live-at-the-chapel-with-tim-key",
+    "blurb": "Tim Key's strange poems and stranger patter, in a church. Appropriately unholy.",
+    "tags": [
+      "comedy",
+      "poetry",
+      "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "bashu-little-stranger-rio",
+    "title": "Cinema Tehran: Bashu the Little Stranger",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3184076",
+    "blurb": "Bahram Beyzai's celebrated film about a boy who finds refuge in a northern village during the Iran-Iraq war. Persian with English subtitles.",
+    "tags": [
+      "iranian",
+      "classic",
+      "drama"
+    ],
+    "price": null
+  },
+  {
     "id": "makers-market-ica",
     "title": "Makers Market",
     "venue": "ICA",
@@ -1084,53 +915,36 @@
     "price": null
   },
   {
-    "id": "winter-fair-oto",
-    "title": "Cafe OTO Winter Fair",
-    "venue": "Cafe OTO",
-    "scene": "words",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "11:00",
-    "url": "https://www.cafeoto.co.uk/events/cafe-oto-winter-fair/",
-    "blurb": "The annual OTO fair: records, gifts and the usual suspects, 11am to 6pm.",
-    "tags": [
-      "fair",
-      "records",
-      "market"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "winter-fair-afters-oto",
-    "title": "Winter Fair Afters Bar w/ The Sprigs + guests",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/winter-fair-afters-bar-w-the-sprigs/",
-    "blurb": "Free entry once the stalls are packed away, with The Sprigs holding court in the bar. A gentle comedown from a day of record shopping.",
-    "tags": [
-      "bar",
-      "live",
-      "free"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "bashu-little-stranger-rio",
-    "title": "Cinema Tehran: Bashu the Little Stranger",
-    "venue": "Rio Cinema",
+    "id": "orlando-lucilas-film-club-genesis",
+    "title": "Orlando with Lucila's Film Club + Hot Literati",
+    "venue": "Genesis Cinema",
     "scene": "cinema",
     "date": "2026-12-06",
     "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3184076",
-    "blurb": "Bahram Beyzai's celebrated film about a boy who finds refuge in a northern village during the Iran-Iraq war. Persian with English subtitles.",
+    "time": "21:00",
+    "url": "https://www.genesiscinema.co.uk/event/116639",
+    "blurb": "Sally Potter's gender-shifting Virginia Woolf adaptation with an introduction from the Hot Literati crowd.",
     "tags": [
-      "iranian",
-      "classic",
-      "drama"
+      "woolf",
+      "queer",
+      "literary"
+    ],
+    "price": null
+  },
+  {
+    "id": "portrait-of-mr-o-close-up",
+    "title": "Portrait of Mr. O",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/portrait-of-mr-o",
+    "blurb": "One part of the Mr. O trilogy, a Sunday evening for those who like their cinema studied and slightly odd.",
+    "tags": [
+      "trilogy",
+      "artists-film",
+      "portrait"
     ],
     "price": null
   },
@@ -1151,6 +965,40 @@
     "price": null
   },
   {
+    "id": "winter-fair-afters-oto",
+    "title": "Winter Fair Afters Bar w/ The Sprigs + guests",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/winter-fair-afters-bar-w-the-sprigs/",
+    "blurb": "Free entry once the stalls are packed away, with The Sprigs holding court in the bar. A gentle comedown from a day of record shopping.",
+    "tags": [
+      "bar",
+      "live",
+      "free"
+    ],
+    "price": "free"
+  },
+  {
+    "id": "winter-fair-oto",
+    "title": "Cafe OTO Winter Fair",
+    "venue": "Cafe OTO",
+    "scene": "words",
+    "date": "2026-12-06",
+    "endDate": null,
+    "time": "11:00",
+    "url": "https://www.cafeoto.co.uk/events/cafe-oto-winter-fair/",
+    "blurb": "The annual OTO fair: records, gifts and the usual suspects, 11am to 6pm.",
+    "tags": [
+      "fair",
+      "records",
+      "market"
+    ],
+    "price": "free"
+  },
+  {
     "id": "charles-hayward-residency-oto",
     "title": "Charles Hayward: Two-Day Residency",
     "venue": "Cafe OTO",
@@ -1164,6 +1012,38 @@
       "improv",
       "drums",
       "residency"
+    ],
+    "price": null
+  },
+  {
+    "id": "rachel-cusk-life-of-m-union-chapel",
+    "title": "An Evening with Rachel Cusk: Life of M",
+    "venue": "Union Chapel",
+    "scene": "words",
+    "date": "2026-12-07",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://unionchapel.org.uk/whats-on/an-evening-with-rachel-cusk-life-of-m",
+    "blurb": "The coolly formal novelist discusses her new book in the Union Chapel's Gothic nave.",
+    "tags": [
+      "literature",
+      "talk",
+      "fiction"
+    ],
+    "price": null
+  },
+  {
+    "id": "100-sunset-rio",
+    "title": "100 Sunset + Intro",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3210171",
+    "blurb": "Screening with an introduction.",
+    "tags": [
+      "world-cinema"
     ],
     "price": null
   },
@@ -1185,21 +1065,6 @@
     "price": null
   },
   {
-    "id": "100-sunset-rio",
-    "title": "100 Sunset + Intro",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-09",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3210171",
-    "blurb": "Screening with an introduction.",
-    "tags": [
-      "world-cinema"
-    ],
-    "price": null
-  },
-  {
     "id": "pink-ulysses-pink-palace-rio",
     "title": "Pink Palace: Pink Ulysses",
     "venue": "Rio Cinema",
@@ -1212,6 +1077,23 @@
     "tags": [
       "queer",
       "film-club"
+    ],
+    "price": null
+  },
+  {
+    "id": "billie-marten-union-chapel",
+    "title": "Billie Marten",
+    "venue": "Union Chapel",
+    "scene": "music",
+    "date": "2026-12-11",
+    "endDate": null,
+    "time": "18:30",
+    "url": "https://unionchapel.org.uk/whats-on/billie-marten",
+    "blurb": "Hushed, pastoral folk with a dry streak, in a room built for exactly that.",
+    "tags": [
+      "folk",
+      "singer-songwriter",
+      "live"
     ],
     "price": null
   },
@@ -1352,6 +1234,23 @@
     "price": "sold out"
   },
   {
+    "id": "londisn16-homemade-rio",
+    "title": "LONDISN16 presents Homemade / A Good Question",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3118688",
+    "blurb": "A local filmmakers' showcase from the LONDISN16 collective, the Rio doing what independent neighbourhood cinemas are for.",
+    "tags": [
+      "shorts",
+      "local",
+      "showcase"
+    ],
+    "price": null
+  },
+  {
     "id": "elizabeth-david-exile-warburg",
     "title": "Elizabeth David and ... Exile",
     "venue": "The Warburg Institute",
@@ -1420,6 +1319,23 @@
     "price": null
   },
   {
+    "id": "unthanks-in-winter-union-chapel",
+    "title": "The Unthanks in Winter: Evening",
+    "venue": "Union Chapel",
+    "scene": "music",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "19:15",
+    "url": "https://unionchapel.org.uk/whats-on/the-unthanks-in-winter-evening",
+    "blurb": "Northumbrian folk sisters turning out their usual wintry, unhurried, faintly eerie seasonal set.",
+    "tags": [
+      "folk",
+      "winter",
+      "live"
+    ],
+    "price": null
+  },
+  {
     "id": "contagious-oto",
     "title": "CONTAGIOUS + Alan Wilkinson / Steve Noble / John Edwards",
     "venue": "Cafe OTO",
@@ -1454,6 +1370,23 @@
     "price": "£16 (£14 adv)"
   },
   {
+    "id": "japan-blues-oto",
+    "title": "Japan Blues: Akari Mochizuki + Hibiki Ichikawa + Howard Williams",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-27",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.cafeoto.co.uk/events/japan-blues-dec-2026/",
+    "blurb": "A free Sunday of live sets and DJ selections from Tokyo and beyond, with a popup kitchen from Drumsco to keep body and soul together.",
+    "tags": [
+      "japanese",
+      "live",
+      "dj"
+    ],
+    "price": "free"
+  },
+  {
     "id": "2001-a-space-odyssey-70mm-pcc",
     "title": "2001: A Space Odyssey in 70mm",
     "venue": "Prince Charles Cinema",
@@ -1469,6 +1402,23 @@
       "sci-fi"
     ],
     "price": null
+  },
+  {
+    "id": "oto-bar-drumsco-oto",
+    "title": "OTO Bar: Drumsco Popup Kitchen + Kenichi Iwasa + Coby Sey + Shoko Yoshida + Flora Yin-Wong",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-28",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.cafeoto.co.uk/events/drumsco-28-dec-2026/",
+    "blurb": "A free post-Christmas bar night with an all-star DJ bench and food from Drumsco. Gentle way to ease back into noise.",
+    "tags": [
+      "dj",
+      "free",
+      "bar"
+    ],
+    "price": "free"
   },
   {
     "id": "hot-house-lrb",
@@ -1500,6 +1450,23 @@
     "tags": [
       "poetry",
       "reading"
+    ],
+    "price": null
+  },
+  {
+    "id": "short-film-about-killing-rio",
+    "title": "Kino Polonia: A Short Film About Killing",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-25",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2998728",
+    "blurb": "Kieslowski's bleak, brilliant extension of the Dekalog's fifth commandment, in the Rio's Polish film strand.",
+    "tags": [
+      "kieslowski",
+      "polish",
+      "drama"
     ],
     "price": null
   }
