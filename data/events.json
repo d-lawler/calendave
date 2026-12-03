@@ -291,23 +291,6 @@
     "price": "£11.50"
   },
   {
-    "id": "neo-noirvember-pcc",
-    "title": "Neo-Noirvember",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-03",
-    "endDate": "2026-12-02",
-    "time": null,
-    "url": "https://princecharlescinema.com/seasons-events/neonoir",
-    "blurb": "A month of paranoia, revenge and bad decisions: Heat, Thief and Night Moves on 35mm alongside Cure, Ms. 45, Mikey and Nicky and In a Lonely Place.",
-    "tags": [
-      "season",
-      "noir",
-      "35mm"
-    ],
-    "price": "£11.50"
-  },
-  {
     "id": "katie-shannon-episode-16-goldsmiths-cca",
     "title": "Katie Shannon: BACK/PRUNE/VIRGIN/RUIN",
     "venue": "Goldsmiths CCA",
@@ -440,157 +423,6 @@
       "christmas"
     ],
     "price": "£18.50"
-  },
-  {
-    "id": "jennifer-walshe-tomomi-adachi-cafe-oto",
-    "title": "Jennifer Walshe / Tomomi Adachi + Jackson Burton",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-11-30",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/jennifer-walshe-tomomi-adachi/",
-    "blurb": "Two of the most unhinged extended vocalists alive in duo: Walshe's glossolalia and character-shifting against Adachi's sound poetry and homemade sensor instruments.",
-    "tags": [
-      "voice",
-      "improv",
-      "sound-poetry"
-    ],
-    "price": "£16"
-  },
-  {
-    "id": "lethal-weapon-alt-xmas-pcc",
-    "title": "Lethal Weapon",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-30",
-    "endDate": null,
-    "time": "20:30",
-    "url": "https://princecharlescinema.com/seasons-events/altxmas",
-    "blurb": "Alt. Xmas: a Christmas film in which things explode.",
-    "tags": [
-      "christmas",
-      "action"
-    ],
-    "price": null
-  },
-  {
-    "id": "merry-christmas-mr-lawrence-pcc",
-    "title": "Merry Christmas, Mr. Lawrence",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-30",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://princecharlescinema.com/seasons-events/nagisashi",
-    "blurb": "Oshima's POW camp drama with Bowie and Ryuichi Sakamoto, scored by the latter.",
-    "tags": [
-      "oshima",
-      "bowie",
-      "japanese"
-    ],
-    "price": null
-  },
-  {
-    "id": "summer-of-soul-rio",
-    "title": "Fashion in Film: Summer of Soul",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-11-30",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3032684",
-    "blurb": "Questlove's Harlem Cultural Festival film, viewed through its clothes.",
-    "tags": [
-      "documentary",
-      "music",
-      "fashion"
-    ],
-    "price": null
-  },
-  {
-    "id": "good-days-smut-press-rio",
-    "title": "World AIDS Day: Good Days, an evening with Smut Press",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2998499",
-    "blurb": "A World AIDS Day evening with Smut Press.",
-    "tags": [
-      "queer",
-      "archive",
-      "event"
-    ],
-    "price": null
-  },
-  {
-    "id": "hodgkinson-kamura-oto",
-    "title": "Tim Hodgkinson & Atsuko Kamura with Eddie Prévost, Zheng Hao + Zhuyang Liu",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/tim-hodgkinson-atsuko-kamura/",
-    "blurb": "The Henry Cow founder meets AMM's Eddie Prévost and friends for a night of improvisation across generations.",
-    "tags": [
-      "improv",
-      "avant-rock",
-      "experimental"
-    ],
-    "price": "£16 (£14 adv)"
-  },
-  {
-    "id": "long-day-closes-funeral-parade-pcc",
-    "title": "Funeral Parade presents The Long Day Closes",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": "18:15",
-    "url": "https://princecharlescinema.com/seasons-events/queer-film",
-    "blurb": "Terence Davies' sublime memory-film of 1950s Liverpool, via the Funeral Parade queer film society.",
-    "tags": [
-      "terence-davies",
-      "queer",
-      "british"
-    ],
-    "price": null
-  },
-  {
-    "id": "silence-equals-death-rio",
-    "title": "World AIDS Day: Silence = Death",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-01",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3060737",
-    "blurb": "A documentary on 1980s AIDS activism, with the Rio's own campaign history folded in, presented with Pink Palace and the Goethe Institut.",
-    "tags": [
-      "documentary",
-      "queer",
-      "activism"
-    ],
-    "price": null
-  },
-  {
-    "id": "christmas-late-shopping-lrb-1202",
-    "title": "Christmas Late Shopping",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-12-02",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://www.eventbrite.co.uk/e/christmas-late-shopping-tickets-2004586065885",
-    "blurb": "An evening of gift-buying among the shelves of Bloomsbury, for those who consider a book a personality.",
-    "tags": [
-      "books",
-      "shopping"
-    ],
-    "price": null
   },
   {
     "id": "jean-francois-stevenin-season-ica",
@@ -813,6 +645,40 @@
     "price": null
   },
   {
+    "id": "planningtorock-ica",
+    "title": "Planningtorock",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2026-12-04",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/live/planningtorock",
+    "blurb": "A one-off headline show from Planningtorock, which will be filmed for a documentary, so behave.",
+    "tags": [
+      "electronic",
+      "pop",
+      "performance"
+    ],
+    "price": null
+  },
+  {
+    "id": "off-circuit-mirage-ica",
+    "title": "Off-Circuit (UK Premiere): Mirage + Q&A",
+    "venue": "ICA",
+    "scene": "cinema",
+    "date": "2026-12-04",
+    "endDate": "2026-12-10",
+    "time": null,
+    "url": "https://www.ica.art/films/off-circuit-mirage",
+    "blurb": "Bingham Bryant's second feature, with a Q&A and a programme of his early work including the UK premiere of For The Plasma.",
+    "tags": [
+      "indie",
+      "premiere",
+      "talk"
+    ],
+    "price": null
+  },
+  {
     "id": "film-ist-close-up",
     "title": "Film ist. 1-6",
     "venue": "Close-Up Film Centre",
@@ -877,6 +743,23 @@
       "comedy",
       "poetry",
       "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "tygapaw-ica",
+    "title": "TYGAPAW",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2026-12-05",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/live/tygapaw",
+    "blurb": "Jamaican-born, Brooklyn-based artist and composer performs live at the ICA.",
+    "tags": [
+      "experimental",
+      "performance",
+      "electronic"
     ],
     "price": null
   },
@@ -1065,6 +948,23 @@
     "price": null
   },
   {
+    "id": "all-these-sleepless-nights-castle",
+    "title": "All These Sleepless Nights, presented by Jellied Reels",
+    "venue": "The Castle Cinema",
+    "scene": "cinema",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": "18:45",
+    "url": "https://thecastlecinema.com/programme/115198/all-these-sleepless-nights-presented-by-jellied-reels/",
+    "blurb": "A presented screening of Michal Marczak's Warsaw night-wandering drama, introduced by Jellied Reels.",
+    "tags": [
+      "presented",
+      "indie",
+      "poland"
+    ],
+    "price": null
+  },
+  {
     "id": "pink-ulysses-pink-palace-rio",
     "title": "Pink Palace: Pink Ulysses",
     "venue": "Rio Cinema",
@@ -1200,6 +1100,23 @@
     "price": null
   },
   {
+    "id": "mandala-of-mr-o-close-up",
+    "title": "Mandala of Mr O",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-12",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/mandala-of-mr-o/",
+    "blurb": "The middle part of the Mr O trilogy, continuing the season that started with Portrait of Mr O.",
+    "tags": [
+      "experimental",
+      "season",
+      "documentary"
+    ],
+    "price": null
+  },
+  {
     "id": "company-2026-oto",
     "title": "COMPANY 2026 (for Derek Bailey)",
     "venue": "Cafe OTO",
@@ -1251,6 +1168,23 @@
     "price": null
   },
   {
+    "id": "guzman-landscape-trilogy-close-up",
+    "title": "Patricio Guzmán: The Trilogy of Landscape and Memory",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-13",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/patricio-guzm-n-the-trilogy-of-landscape-and-memory/",
+    "blurb": "Nostalgia for the Light, The Pearl Button and The Cordillera of Dreams in one sitting, as a tribute to Guzmán.",
+    "tags": [
+      "documentary",
+      "chile",
+      "marathon"
+    ],
+    "price": null
+  },
+  {
     "id": "elizabeth-david-exile-warburg",
     "title": "Elizabeth David and ... Exile",
     "venue": "The Warburg Institute",
@@ -1264,6 +1198,23 @@
       "food",
       "talk",
       "history"
+    ],
+    "price": null
+  },
+  {
+    "id": "nick-collins-dark-from-light-close-up",
+    "title": "Nick Collins: Dark from Light + Q&A",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-14",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/experimental-cinema/nick-collins-dark-from-light/",
+    "blurb": "An experimental cinema evening with the filmmaker present for questions.",
+    "tags": [
+      "experimental",
+      "artist-film",
+      "talk"
     ],
     "price": null
   },
@@ -1332,6 +1283,23 @@
       "folk",
       "winter",
       "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "mr-o-book-of-the-dead-close-up",
+    "title": "Mr O's Book of the Dead",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/mr-o-s-book-of-the-dead/",
+    "blurb": "The closing film of the Mr O trilogy.",
+    "tags": [
+      "experimental",
+      "season",
+      "documentary"
     ],
     "price": null
   },
