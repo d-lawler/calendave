@@ -69,40 +69,6 @@
     "price": "free"
   },
   {
-    "id": "wakaliga-chisenhale",
-    "title": "Wakaliga Uganda: new commission",
-    "venue": "Chisenhale Gallery",
-    "scene": "art",
-    "date": "2026-10-02",
-    "endDate": "2026-12-06",
-    "time": null,
-    "url": "https://chisenhale.org.uk/",
-    "blurb": "The Wakaliwood studio premieres a newly commissioned film on the warrior Kibuuka Omumbaale. Ugandan no-budget action cinema meets the London commission circuit, the autumn's most improbable opening.",
-    "tags": [
-      "exhibition",
-      "opening",
-      "film"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "wakaliga-uganda-chisenhale",
-    "title": "Wakaliga Uganda: Kibuuka Omumbaale",
-    "venue": "Chisenhale Gallery",
-    "scene": "art",
-    "date": "2026-10-02",
-    "endDate": "2026-12-06",
-    "time": null,
-    "url": "https://chisenhale.org.uk/project/wakaliga-uganda/",
-    "blurb": "Wakaliwood, Kampala's ultra low budget action film factory, premieres a new commission about a Baganda warrior god. Supa-action in Bow, which is not a sentence you get often.",
-    "tags": [
-      "exhibition",
-      "film",
-      "commission"
-    ],
-    "price": "free"
-  },
-  {
     "id": "katherine-hubbard-great-room-studio-voltaire",
     "title": "Katherine Hubbard: The Great Room",
     "venue": "Studio Voltaire",
@@ -256,24 +222,6 @@
     "price": "free"
   },
   {
-    "id": "singalonga-rocky-horror-pcc",
-    "title": "Sing-A-Long-A Rocky Horror Picture Show",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-10-30",
-    "endDate": "2026-12-03",
-    "time": "20:30",
-    "url": "https://princecharlescinema.com/film/2690/singalonga-rocky-horror-picture-show",
-    "blurb": "The PCC's long-running audience participation Rocky, with Halloween weekend dates and encores into late November and December. All listed dates showing sold out, so pounce on returns.",
-    "tags": [
-      "sing-along",
-      "cult",
-      "halloween",
-      "sold-out"
-    ],
-    "price": "£18.50"
-  },
-  {
     "id": "eyes-wide-shut-35mm-pcc",
     "title": "Eyes Wide Shut on 35mm",
     "venue": "Prince Charles Cinema",
@@ -392,23 +340,6 @@
     "price": "£19"
   },
   {
-    "id": "london-international-animation-festival-barbican",
-    "title": "London International Animation Festival 2026",
-    "venue": "Barbican Cinema",
-    "scene": "cinema",
-    "date": "2026-11-27",
-    "endDate": "2026-12-06",
-    "time": null,
-    "url": "https://www.barbican.org.uk/whats-on/2026/series/london-international-animation-festival-2026",
-    "blurb": "LIAF's annual sweep of the strange end of animation, from abstract shorts to adults only programmes.",
-    "tags": [
-      "festival",
-      "animation",
-      "experimental"
-    ],
-    "price": null
-  },
-  {
     "id": "muppet-christmas-carol-sing-along-pcc",
     "title": "The Muppet Christmas Carol Sing-Along",
     "venue": "Prince Charles Cinema",
@@ -442,158 +373,6 @@
     "price": null
   },
   {
-    "id": "celia-paul-marina-warner-lrb",
-    "title": "Celia Paul & Marina Warner: Objects of Desire",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/celia-paul-marina-warner-objects-of-desire-tickets-2003287062531",
-    "blurb": "The painter and the mythographer on things we want too much. Sold out at time of checking.",
-    "tags": [
-      "books",
-      "art",
-      "conversation"
-    ],
-    "price": null
-  },
-  {
-    "id": "filipiniana-close-up",
-    "title": "Filipiñana",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "20:15",
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/filipi-ana",
-    "blurb": "Rafael Manuel's deadpan golf-club allegory of class and power in the Philippines, screened as part of the Histoires du cinéma series.",
-    "tags": [
-      "drama",
-      "philippines",
-      "histoires-du-cinema"
-    ],
-    "price": null
-  },
-  {
-    "id": "grain-suzueri-oto",
-    "title": "GRAIN presents: suzueri + Crosspiece",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/grain-presents-suzueri-crosspiece/",
-    "blurb": "A GRAIN double bill of small, strange electronic and improvised sound.",
-    "tags": [
-      "experimental",
-      "electronic",
-      "improv"
-    ],
-    "price": "£14 (£12 adv)"
-  },
-  {
-    "id": "paul-warner-lrb",
-    "title": "Celia Paul & Marina Warner: Objects of Desire",
-    "venue": "London Review Bookshop",
-    "scene": "words",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.eventbrite.co.uk/e/celia-paul-marina-warner-objects-of-desire-tickets-2003287062531",
-    "blurb": "The painter and the mythographer on longing, things and the stories we hang on them. Sold out, so try the returns.",
-    "tags": [
-      "art",
-      "literature",
-      "talk"
-    ],
-    "price": "sold out"
-  },
-  {
-    "id": "poetry-slam-final-genesis",
-    "title": "Genesis Poetry Slam 2026 Final",
-    "venue": "Genesis Cinema",
-    "scene": "words",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.genesiscinema.co.uk/event/92613",
-    "blurb": "The year's monthly heat winners go head to head in the Mile End cinema's slam final. Doors 18:30.",
-    "tags": [
-      "poetry",
-      "slam",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "santa-sangre-pink-palace-rio",
-    "title": "Pink Palace: Santa Sangre",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/",
-    "blurb": "Jodorowsky's circus-bred fever dream of mutilation and maternal devotion, in the Rio's queer cult strand.",
-    "tags": [
-      "jodorowsky",
-      "cult",
-      "surreal"
-    ],
-    "price": null
-  },
-  {
-    "id": "tale-of-winter-pcc",
-    "title": "A Tale of Winter",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "18:15",
-    "url": "https://princecharlescinema.com/seasons-events/ericrohmer",
-    "blurb": "Rohmer's romance of missed connections and stubborn faith.",
-    "tags": [
-      "rohmer",
-      "french"
-    ],
-    "price": null
-  },
-  {
-    "id": "wuthering-heights-screentalk-barbican",
-    "title": "Wuthering Heights + ScreenTalk",
-    "venue": "Barbican Cinema",
-    "scene": "cinema",
-    "date": "2026-12-03",
-    "endDate": null,
-    "time": "18:20",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/wuthering-heights-screentalk",
-    "blurb": "A screening of the Brontë adaptation followed by a ScreenTalk, for those who like their moors with commentary.",
-    "tags": [
-      "talk",
-      "adaptation",
-      "screentalk"
-    ],
-    "price": null
-  },
-  {
-    "id": "brian-bilston-union-chapel",
-    "title": "Brian Bilston: How to Lay an Egg with a Horse Inside",
-    "venue": "Union Chapel",
-    "scene": "words",
-    "date": "2026-12-04",
-    "endDate": null,
-    "time": "18:30",
-    "url": "https://unionchapel.org.uk/whats-on/brian-bilston--how-to-lay-an-egg-with-a-horse-inside",
-    "blurb": "The Poet Laureate of Twitter delivers puns and palindromes to a pew-bound audience.",
-    "tags": [
-      "poetry",
-      "comedy",
-      "live"
-    ],
-    "price": null
-  },
-  {
     "id": "esther-anderson-retrospective-rio",
     "title": "Esther Anderson Retrospective",
     "venue": "Rio Cinema",
@@ -607,57 +386,6 @@
       "retrospective",
       "black-british",
       "rarities"
-    ],
-    "price": null
-  },
-  {
-    "id": "lips-to-moon-oto",
-    "title": "From the Lips to the Moon",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-04",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/from-the-lips-to-the-moon-dec-26/",
-    "blurb": "A five-piece of voices, keys, bass and electronics: Maddalena Ghezzi, Maria Chiara Argirò, Ruth Goller, Pouya Ehsaei and Tara Fatehi.",
-    "tags": [
-      "jazz",
-      "improv",
-      "vocals"
-    ],
-    "price": "£16 (£14 adv)"
-  },
-  {
-    "id": "stranger-than-paradise-close-up",
-    "title": "Stranger Than Paradise",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-04",
-    "endDate": null,
-    "time": "20:15",
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/stranger-than-paradise",
-    "blurb": "Jarmusch's black and white landmark of doing nothing in New York, Cleveland and Florida, still the best advert for boredom.",
-    "tags": [
-      "jarmusch",
-      "indie",
-      "histoires-du-cinema"
-    ],
-    "price": null
-  },
-  {
-    "id": "planningtorock-ica",
-    "title": "Planningtorock",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-12-04",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/live/planningtorock",
-    "blurb": "A one-off headline show from Planningtorock, which will be filmed for a documentary, so behave.",
-    "tags": [
-      "electronic",
-      "pop",
-      "performance"
     ],
     "price": null
   },
@@ -679,23 +407,6 @@
     "price": null
   },
   {
-    "id": "film-ist-close-up",
-    "title": "Film ist. 1-6",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-05",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/film-ist",
-    "blurb": "Gustav Deutsch's found-footage compendium assembling a century of cinema's earliest images into a single, bewitching essay.",
-    "tags": [
-      "found-footage",
-      "essay",
-      "experimental"
-    ],
-    "price": null
-  },
-  {
     "id": "lord-of-the-rings-trilogy-35mm-pcc",
     "title": "The Lord of the Rings Trilogy [Theatrical Editions] on 35mm",
     "venue": "Prince Charles Cinema",
@@ -711,175 +422,6 @@
       "35mm"
     ],
     "price": "from £20"
-  },
-  {
-    "id": "syfkhan-oto",
-    "title": "Mohammad Syfkhan: I Love You Ireland album release",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-05",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/mohammad-syfkhan-i-love-you-ireland/",
-    "blurb": "Kurdish saz virtuoso launches an album with a title that wins the week.",
-    "tags": [
-      "folk",
-      "world",
-      "album-launch"
-    ],
-    "price": "£20 (£17 adv)"
-  },
-  {
-    "id": "tim-key-union-chapel",
-    "title": "Live At The Chapel with Tim Key",
-    "venue": "Union Chapel",
-    "scene": "words",
-    "date": "2026-12-05",
-    "endDate": null,
-    "time": "18:30",
-    "url": "https://unionchapel.org.uk/whats-on/live-at-the-chapel-with-tim-key",
-    "blurb": "Tim Key's strange poems and stranger patter, in a church. Appropriately unholy.",
-    "tags": [
-      "comedy",
-      "poetry",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "tygapaw-ica",
-    "title": "TYGAPAW",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-12-05",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/live/tygapaw",
-    "blurb": "Jamaican-born, Brooklyn-based artist and composer performs live at the ICA.",
-    "tags": [
-      "experimental",
-      "performance",
-      "electronic"
-    ],
-    "price": null
-  },
-  {
-    "id": "bashu-little-stranger-rio",
-    "title": "Cinema Tehran: Bashu the Little Stranger",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3184076",
-    "blurb": "Bahram Beyzai's celebrated film about a boy who finds refuge in a northern village during the Iran-Iraq war. Persian with English subtitles.",
-    "tags": [
-      "iranian",
-      "classic",
-      "drama"
-    ],
-    "price": null
-  },
-  {
-    "id": "makers-market-ica",
-    "title": "Makers Market",
-    "venue": "ICA",
-    "scene": "words",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.ica.art/bookshop/makers-market",
-    "blurb": "The ICA's first makers market fills the Theatre with London artists selling prints, ceramics and zines, with mulled wine for morale. The nearest thing to a December print fair we could find.",
-    "tags": [
-      "market",
-      "zines",
-      "print"
-    ],
-    "price": null
-  },
-  {
-    "id": "orlando-lucilas-film-club-genesis",
-    "title": "Orlando with Lucila's Film Club + Hot Literati",
-    "venue": "Genesis Cinema",
-    "scene": "cinema",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "21:00",
-    "url": "https://www.genesiscinema.co.uk/event/116639",
-    "blurb": "Sally Potter's gender-shifting Virginia Woolf adaptation with an introduction from the Hot Literati crowd.",
-    "tags": [
-      "woolf",
-      "queer",
-      "literary"
-    ],
-    "price": null
-  },
-  {
-    "id": "portrait-of-mr-o-close-up",
-    "title": "Portrait of Mr. O",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/portrait-of-mr-o",
-    "blurb": "One part of the Mr. O trilogy, a Sunday evening for those who like their cinema studied and slightly odd.",
-    "tags": [
-      "trilogy",
-      "artists-film",
-      "portrait"
-    ],
-    "price": null
-  },
-  {
-    "id": "pozi-velcro-flats-rio",
-    "title": "Velcro Flats presents POZI",
-    "venue": "Rio Cinema",
-    "scene": "art",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "12:30",
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2949897",
-    "blurb": "Daytime show running 12.30pm to 6pm.",
-    "tags": [
-      "queer",
-      "event"
-    ],
-    "price": null
-  },
-  {
-    "id": "winter-fair-afters-oto",
-    "title": "Winter Fair Afters Bar w/ The Sprigs + guests",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/winter-fair-afters-bar-w-the-sprigs/",
-    "blurb": "Free entry once the stalls are packed away, with The Sprigs holding court in the bar. A gentle comedown from a day of record shopping.",
-    "tags": [
-      "bar",
-      "live",
-      "free"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "winter-fair-oto",
-    "title": "Cafe OTO Winter Fair",
-    "venue": "Cafe OTO",
-    "scene": "words",
-    "date": "2026-12-06",
-    "endDate": null,
-    "time": "11:00",
-    "url": "https://www.cafeoto.co.uk/events/cafe-oto-winter-fair/",
-    "blurb": "The annual OTO fair: records, gifts and the usual suspects, 11am to 6pm.",
-    "tags": [
-      "fair",
-      "records",
-      "market"
-    ],
-    "price": "free"
   },
   {
     "id": "charles-hayward-residency-oto",
@@ -914,6 +456,38 @@
       "fiction"
     ],
     "price": null
+  },
+  {
+    "id": "mouchette-close-up",
+    "title": "Mouchette",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-07",
+    "endDate": "2026-12-31",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/mouchette",
+    "blurb": "Bresson's bleakest girl, filtered through a Histoires du cinema programme that runs all month.",
+    "tags": [
+      "bresson",
+      "arthouse"
+    ],
+    "price": null
+  },
+  {
+    "id": "sound-bureau-20-hamlet",
+    "title": "The Sound Bureau (20): Durrant/Karlsen + Davies + Spinks/Wilding",
+    "venue": "The Hamlet",
+    "scene": "music",
+    "date": "2026-12-08",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.ents24.com/london-events/the-hamlet-cocktail-bar-and-restaurant/the-sound-bureau-20/7561429",
+    "blurb": "Free improvisation in the basement of a Streatham cocktail bar, three sets of duos and trios for the price of a pint and a half.",
+    "tags": [
+      "improv",
+      "experimental"
+    ],
+    "price": "£8 (£10 door)"
   },
   {
     "id": "100-sunset-rio",
@@ -961,6 +535,40 @@
       "presented",
       "indie",
       "poland"
+    ],
+    "price": null
+  },
+  {
+    "id": "dis-fig-microplastics-ica",
+    "title": "Dis Fig + Microplastics",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.ica.art/live/dis-fig-microplastics",
+    "blurb": "Dis Fig's very physical live show, voice and body in the crowd, paired with Microplastics, a new rock band featuring 96 back, aya and Jennifer Walton.",
+    "tags": [
+      "experimental",
+      "pop",
+      "live"
+    ],
+    "price": "£22.50"
+  },
+  {
+    "id": "film-quiz-barbican",
+    "title": "Barbican Film Quiz: Festive Edition",
+    "venue": "Barbican Cinema",
+    "scene": "words",
+    "date": "2026-12-09",
+    "endDate": null,
+    "time": "18:45",
+    "url": "https://www.barbican.org.uk/whats-on/2026/event/barbican-film-quiz",
+    "blurb": "Teams of up to six answer questions on everything from Scorsese epics to kaiju. Arrive promptly, booking essential.",
+    "tags": [
+      "quiz",
+      "film",
+      "social"
     ],
     "price": null
   },
@@ -1029,6 +637,22 @@
       "talks",
       "performance",
       "institutions"
+    ],
+    "price": null
+  },
+  {
+    "id": "shadows-forgotten-ancestors-close-up",
+    "title": "Shadows of Forgotten Ancestors",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-11",
+    "endDate": "2026-12-30",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/shadows-of-forgotten-ancestors",
+    "blurb": "Parajanov's hallucinatory Carpathian folk tragedy, all colour filters and swinging cameras.",
+    "tags": [
+      "parajanov",
+      "arthouse"
     ],
     "price": null
   },
@@ -1219,6 +843,22 @@
     "price": null
   },
   {
+    "id": "its-a-wonderful-life-rio",
+    "title": "Classic Matinee: It's a Wonderful Life",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-14",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=251909",
+    "blurb": "The seasonal Capra, in a Dalston matinee slot for those who like their sentiment in a proper cinema.",
+    "tags": [
+      "classic",
+      "christmas"
+    ],
+    "price": null
+  },
+  {
     "id": "london-sacred-harp-oto",
     "title": "London Sacred Harp",
     "venue": "Cafe OTO",
@@ -1251,6 +891,22 @@
       "live"
     ],
     "price": "£17 (£15 adv)"
+  },
+  {
+    "id": "bell-book-candle-rio",
+    "title": "Pink Palace: Bell, Book and Candle",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-17",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3061039",
+    "blurb": "Kim Novak as a Greenwich Village witch in the Rio's Pink Palace strand of camp classics.",
+    "tags": [
+      "camp",
+      "classic"
+    ],
+    "price": null
   },
   {
     "id": "dj-scotch-egg-residency-oto",
