@@ -395,7 +395,7 @@
     "venue": "ICA",
     "scene": "cinema",
     "date": "2026-12-04",
-    "endDate": "2026-12-10",
+    "endDate": "2026-12-16",
     "time": null,
     "url": "https://www.ica.art/films/off-circuit-mirage",
     "blurb": "Bingham Bryant's second feature, with a Q&A and a programme of his early work including the UK premiere of For The Plasma.",
@@ -424,40 +424,6 @@
     "price": "from £20"
   },
   {
-    "id": "charles-hayward-residency-oto",
-    "title": "Charles Hayward: Two-Day Residency",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-07",
-    "endDate": "2026-12-08",
-    "time": null,
-    "url": "https://www.cafeoto.co.uk/events/charles-hayward-two-day-residency/",
-    "blurb": "Two nights with the drummer of This Heat and Quiet Sun, who is rarely predictable twice running. Check the page for the pairings.",
-    "tags": [
-      "improv",
-      "drums",
-      "residency"
-    ],
-    "price": null
-  },
-  {
-    "id": "rachel-cusk-life-of-m-union-chapel",
-    "title": "An Evening with Rachel Cusk: Life of M",
-    "venue": "Union Chapel",
-    "scene": "words",
-    "date": "2026-12-07",
-    "endDate": null,
-    "time": "18:00",
-    "url": "https://unionchapel.org.uk/whats-on/an-evening-with-rachel-cusk-life-of-m",
-    "blurb": "The coolly formal novelist discusses her new book in the Union Chapel's Gothic nave.",
-    "tags": [
-      "literature",
-      "talk",
-      "fiction"
-    ],
-    "price": null
-  },
-  {
     "id": "mouchette-close-up",
     "title": "Mouchette",
     "venue": "Close-Up Film Centre",
@@ -472,22 +438,6 @@
       "arthouse"
     ],
     "price": null
-  },
-  {
-    "id": "sound-bureau-20-hamlet",
-    "title": "The Sound Bureau (20): Durrant/Karlsen + Davies + Spinks/Wilding",
-    "venue": "The Hamlet",
-    "scene": "music",
-    "date": "2026-12-08",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.ents24.com/london-events/the-hamlet-cocktail-bar-and-restaurant/the-sound-bureau-20/7561429",
-    "blurb": "Free improvisation in the basement of a Streatham cocktail bar, three sets of duos and trios for the price of a pint and a half.",
-    "tags": [
-      "improv",
-      "experimental"
-    ],
-    "price": "£8 (£10 door)"
   },
   {
     "id": "100-sunset-rio",
@@ -653,6 +603,23 @@
     "tags": [
       "parajanov",
       "arthouse"
+    ],
+    "price": null
+  },
+  {
+    "id": "recherche-medee-ica",
+    "title": "Off-Circuit: Recherche Médée + Q&A (UK Premiere)",
+    "venue": "ICA",
+    "scene": "cinema",
+    "date": "2026-12-11",
+    "endDate": "2026-12-17",
+    "time": null,
+    "url": "https://www.ica.art/films/off-circuit-recherche-medee",
+    "blurb": "Mathilde Girard and friends read Heiner Müller's Medea Material aloud around kitchen tables, and the myth drifts into talk of love and parenthood. Girard attends the opening night Q&A.",
+    "tags": [
+      "experimental",
+      "documentary",
+      "uk-premiere"
     ],
     "price": null
   },
@@ -977,6 +944,22 @@
     "price": "£15 (£13 adv)"
   },
   {
+    "id": "night-of-shorts-lrb",
+    "title": "A Night of Shorts",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/a-night-of-shorts-tickets-2005914080011",
+    "blurb": "A Monday night of short pieces at the bookshop, a sensible way to see in the solstice week.",
+    "tags": [
+      "readings",
+      "shorts"
+    ],
+    "price": "£10"
+  },
+  {
     "id": "black-christmas-song-cycle-oto",
     "title": "Art Terry's Black Christmas Song Cycle",
     "venue": "Cafe OTO",
@@ -1062,6 +1045,40 @@
     "price": null
   },
   {
+    "id": "currents-ica",
+    "title": "CURRENTS",
+    "venue": "ICA",
+    "scene": "art",
+    "date": "2027-01-15",
+    "endDate": "2027-03-28",
+    "time": null,
+    "url": "https://www.ica.art/exhibitions/currents",
+    "blurb": "Ana Viktoria Dzinic, Louis Morlæ, Ruoru Mou and Claudia Williams fill the main galleries, while artist-run Existers guest-curate three group shows in the Back Gallery. Part of the ICA's 80th birthday.",
+    "tags": [
+      "sculpture",
+      "video",
+      "emerging"
+    ],
+    "price": "£8.75"
+  },
+  {
+    "id": "safi-faye-barbican",
+    "title": "Hidden Figures: Safi Faye",
+    "venue": "Barbican Cinema",
+    "scene": "cinema",
+    "date": "2027-01-19",
+    "endDate": "2027-01-30",
+    "time": null,
+    "url": "https://www.barbican.org.uk/whats-on/2027/series/hidden-figures-safi-faye",
+    "blurb": "A season devoted to the late Senegalese director, whose films put rural village life and women's voices at the centre. Every title screens again on the final Saturday for the completist.",
+    "tags": [
+      "season",
+      "senegal",
+      "ethnographic"
+    ],
+    "price": null
+  },
+  {
     "id": "sleep-gate-lrb",
     "title": "Sylvia Legris & Richard Scott: Sleep Gate",
     "venue": "London Review Bookshop",
@@ -1091,6 +1108,71 @@
       "kieslowski",
       "polish",
       "drama"
+    ],
+    "price": null
+  },
+  {
+    "id": "rebis-book-lrb",
+    "title": "Shola von Reinhold & Lola Olufemi: The Rebis Book",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-01-27",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/shola-von-reinhold-lola-olufemi-the-rebis-book-tickets-2005386561188",
+    "blurb": "Two writers in conversation about The Rebis Book.",
+    "tags": [
+      "conversation",
+      "books"
+    ],
+    "price": "£10"
+  },
+  {
+    "id": "glass-constellation-lrb",
+    "title": "Arthur Sze & Sarah Howe: The Glass Constellation",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-01-28",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/arthur-sze-sarah-howe-the-glass-constellation-tickets-2005292266149",
+    "blurb": "Poets Arthur Sze and Sarah Howe discuss and read from The Glass Constellation.",
+    "tags": [
+      "poetry",
+      "readings"
+    ],
+    "price": "£10"
+  },
+  {
+    "id": "writing-woman-lrb",
+    "title": "Julia Blackburn & Octavia Bright: A Writing Woman",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-02-02",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/julia-blackburn-octavia-bright-a-writing-woman-tickets-2006120753176",
+    "blurb": "Julia Blackburn in conversation with Octavia Bright about A Writing Woman.",
+    "tags": [
+      "conversation",
+      "books"
+    ],
+    "price": "£10"
+  },
+  {
+    "id": "philippine-cinema-barbican",
+    "title": "Masterpieces of Philippine Cinema",
+    "venue": "Barbican Cinema",
+    "scene": "cinema",
+    "date": "2027-02-09",
+    "endDate": "2027-02-28",
+    "time": null,
+    "url": "https://www.barbican.org.uk/whats-on/2027/series/masterpieces-of-philippine-cinema",
+    "blurb": "Fiction, documentary and experimental work from 1974 to 1994, made by filmmakers dodging Marcos-era censorship. Brocka, de Leon and Bernal are among the names, with some post-screening talks.",
+    "tags": [
+      "season",
+      "philippines",
+      "archive"
     ],
     "price": null
   }
