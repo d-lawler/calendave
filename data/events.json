@@ -273,22 +273,6 @@
     "price": null
   },
   {
-    "id": "barry-lyndon-35mm-pcc",
-    "title": "Barry Lyndon on 35mm",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-16",
-    "endDate": "2026-12-10",
-    "time": null,
-    "url": "https://princecharlescinema.com/film/1865452/barry-lyndon",
-    "blurb": "Kubrick's candlelit costume drama on 35mm, two dates only. Three hours of exquisite misfortune.",
-    "tags": [
-      "35mm",
-      "kubrick"
-    ],
-    "price": "£11.50"
-  },
-  {
     "id": "film-london-jarman-award-2026-whitechapel",
     "title": "The Film London Jarman Award 2026",
     "venue": "Whitechapel Gallery",
@@ -440,21 +424,6 @@
     "price": null
   },
   {
-    "id": "100-sunset-rio",
-    "title": "100 Sunset + Intro",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-09",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3210171",
-    "blurb": "Screening with an introduction.",
-    "tags": [
-      "world-cinema"
-    ],
-    "price": null
-  },
-  {
     "id": "ahmed-residency-oto",
     "title": "Ahmed: Four-Day Residency",
     "venue": "Cafe OTO",
@@ -468,73 +437,6 @@
       "free-jazz",
       "improv",
       "residency"
-    ],
-    "price": null
-  },
-  {
-    "id": "all-these-sleepless-nights-castle",
-    "title": "All These Sleepless Nights, presented by Jellied Reels",
-    "venue": "The Castle Cinema",
-    "scene": "cinema",
-    "date": "2026-12-09",
-    "endDate": null,
-    "time": "18:45",
-    "url": "https://thecastlecinema.com/programme/115198/all-these-sleepless-nights-presented-by-jellied-reels/",
-    "blurb": "A presented screening of Michal Marczak's Warsaw night-wandering drama, introduced by Jellied Reels.",
-    "tags": [
-      "presented",
-      "indie",
-      "poland"
-    ],
-    "price": null
-  },
-  {
-    "id": "dis-fig-microplastics-ica",
-    "title": "Dis Fig + Microplastics",
-    "venue": "ICA",
-    "scene": "music",
-    "date": "2026-12-09",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.ica.art/live/dis-fig-microplastics",
-    "blurb": "Dis Fig's very physical live show, voice and body in the crowd, paired with Microplastics, a new rock band featuring 96 back, aya and Jennifer Walton.",
-    "tags": [
-      "experimental",
-      "pop",
-      "live"
-    ],
-    "price": "£22.50"
-  },
-  {
-    "id": "film-quiz-barbican",
-    "title": "Barbican Film Quiz: Festive Edition",
-    "venue": "Barbican Cinema",
-    "scene": "words",
-    "date": "2026-12-09",
-    "endDate": null,
-    "time": "18:45",
-    "url": "https://www.barbican.org.uk/whats-on/2026/event/barbican-film-quiz",
-    "blurb": "Teams of up to six answer questions on everything from Scorsese epics to kaiju. Arrive promptly, booking essential.",
-    "tags": [
-      "quiz",
-      "film",
-      "social"
-    ],
-    "price": null
-  },
-  {
-    "id": "pink-ulysses-pink-palace-rio",
-    "title": "Pink Palace: Pink Ulysses",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-10",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/Home",
-    "blurb": "Pink Palace, the queer lo-fi film club, on its Thursday slot.",
-    "tags": [
-      "queer",
-      "film-club"
     ],
     "price": null
   },
@@ -906,6 +808,22 @@
       "folk",
       "winter",
       "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "unthanks-winter-matinee-union-chapel",
+    "title": "The Unthanks in Winter: Matinee",
+    "venue": "Union Chapel",
+    "scene": "music",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": "15:00",
+    "url": "https://unionchapel.org.uk/whats-on/the-unthanks-in-winter-matinee",
+    "blurb": "The matinee edition of the Unthanks' annual winter ritual, Northumbrian folk sung beneath the chapel's rafters for those who prefer to be home by dark.",
+    "tags": [
+      "folk",
+      "seasonal"
     ],
     "price": null
   },
