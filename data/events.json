@@ -17,40 +17,6 @@
     "price": "free"
   },
   {
-    "id": "wang-goldsmiths",
-    "title": "Evelyn Taocheng Wang: Being Poetic Ruins Life",
-    "venue": "Goldsmiths CCA",
-    "scene": "art",
-    "date": "2026-09-25",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://goldsmithscca.art/exhibition/evelyn-taocheng-wang/",
-    "blurb": "Agnes Martin grids smuggled into Chinese calligraphy, seals and pop culture figures, in her first UK institutional show. That title alone earns the trip to New Cross.",
-    "tags": [
-      "exhibition",
-      "painting",
-      "textile"
-    ],
-    "price": null
-  },
-  {
-    "id": "contreras-lomas-gasworks",
-    "title": "Paloma Contreras Lomas: Disco Inferno",
-    "venue": "Gasworks",
-    "scene": "art",
-    "date": "2026-10-01",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://www.gasworks.org.uk/exhibitions/paloma-contreras-lomas-exhibition/",
-    "blurb": "Room-sized murals, a plush sculpture and a 15 minute film retelling Mexico's cartel war years as darkly comic hell. Folklore and pop culture doing grim overtime in Vauxhall.",
-    "tags": [
-      "exhibition",
-      "painting",
-      "film"
-    ],
-    "price": null
-  },
-  {
     "id": "yuko-mohri-in-concert-barbican-curve",
     "title": "Yuko Mohri: In Concert",
     "venue": "Barbican, The Curve",
@@ -120,40 +86,6 @@
     "price": "free"
   },
   {
-    "id": "preiss-cell",
-    "title": "Jeff Preiss: Orchard Documents",
-    "venue": "Cell Project Space",
-    "scene": "art",
-    "date": "2026-10-08",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://www.cellprojects.org/exhibitions/jeffpreissorchard-documents",
-    "blurb": "The cinematographer and diarist filmmaker on Orchard, the much mythologised Lower East Side artist-run gallery. Downtown New York institutional memory in a Cambridge Heath project space.",
-    "tags": [
-      "exhibition",
-      "film",
-      "archive"
-    ],
-    "price": null
-  },
-  {
-    "id": "rebecca-warren-there-will-be-another-you-maureen-paley",
-    "title": "Rebecca Warren: There Will Be Another You",
-    "venue": "Maureen Paley",
-    "scene": "art",
-    "date": "2026-10-09",
-    "endDate": "2026-12-12",
-    "time": null,
-    "url": "https://www.maureenpaley.com/exhibitions/rebecca-warren",
-    "blurb": "Warren's lumpen, knowing sculpture spread across both Bethnal Green spaces, Herald Street and Three Colts Lane. Make a crawl of it with Cell and Chisenhale.",
-    "tags": [
-      "exhibition",
-      "sculpture",
-      "gallery"
-    ],
-    "price": "free"
-  },
-  {
     "id": "sturtevant-eat-the-outside-raven-row",
     "title": "Sturtevant: Eat the Outside to Light Up the Inside",
     "venue": "Raven Row",
@@ -184,23 +116,6 @@
       "director-season",
       "season",
       "classic"
-    ],
-    "price": null
-  },
-  {
-    "id": "imamura-season-ica",
-    "title": "The Lower Depths: The Cinema of Shohei Imamura",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-10-22",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://www.ica.art/films/imamura",
-    "blurb": "The first major UK Imamura retrospective in 25 years: Pigs and Battleships, The Insect Woman, Vengeance is Mine, The Ballad of Narayama, plus 16mm and 35mm rarities.",
-    "tags": [
-      "director-season",
-      "japanese",
-      "restoration"
     ],
     "price": null
   },
@@ -239,23 +154,6 @@
     "price": "£11.50"
   },
   {
-    "id": "katie-shannon-episode-16-goldsmiths-cca",
-    "title": "Katie Shannon: BACK/PRUNE/VIRGIN/RUIN",
-    "venue": "Goldsmiths CCA",
-    "scene": "art",
-    "date": "2026-11-06",
-    "endDate": "2026-12-12",
-    "time": null,
-    "url": "https://goldsmithscca.art/exhibition/episode-16-katie-shannon/",
-    "blurb": "Glasgow artist who treats the event itself as the medium, drawing on peripheral music histories and feminist ideas of time. Go to the opening on 5 November; that is probably the work.",
-    "tags": [
-      "exhibition",
-      "performance",
-      "music"
-    ],
-    "price": null
-  },
-  {
     "id": "pereda-season-ica",
     "title": "Between the Lines: Films by Nicolás Pereda",
     "venue": "ICA",
@@ -271,23 +169,6 @@
       "season"
     ],
     "price": null
-  },
-  {
-    "id": "film-london-jarman-award-2026-whitechapel",
-    "title": "The Film London Jarman Award 2026",
-    "venue": "Whitechapel Gallery",
-    "scene": "art",
-    "date": "2026-11-17",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://www.whitechapelgallery.org/exhibitions/the-film-london-jarman-award-2026/",
-    "blurb": "Sadia Pineda Hameed, Ilona Sagar, Rhea Storr and Alia Syed in the Assembly Room, winner named 24 November. The annual temperature check on British artists' moving image.",
-    "tags": [
-      "exhibition",
-      "artists-film",
-      "prize"
-    ],
-    "price": "free"
   },
   {
     "id": "andrius-arutiunian-they-tried-to-count-us-hayward",
@@ -357,23 +238,6 @@
     "price": null
   },
   {
-    "id": "esther-anderson-retrospective-rio",
-    "title": "Esther Anderson Retrospective",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-04",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3121931",
-    "blurb": "Opens with her directorial debut Two Gentleman Sharing, then rarities including Mystery Movie, Bob Marley: The Making of a Legend and A Warm December with a Q&A.",
-    "tags": [
-      "retrospective",
-      "black-british",
-      "rarities"
-    ],
-    "price": null
-  },
-  {
     "id": "off-circuit-mirage-ica",
     "title": "Off-Circuit (UK Premiere): Mirage + Q&A",
     "venue": "ICA",
@@ -391,23 +255,6 @@
     "price": null
   },
   {
-    "id": "lord-of-the-rings-trilogy-35mm-pcc",
-    "title": "The Lord of the Rings Trilogy [Theatrical Editions] on 35mm",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-12-05",
-    "endDate": "2026-12-12",
-    "time": "23:30",
-    "url": "https://princecharlescinema.com/film/3262426/the-lord-of-the-rings-trilogy-theatrical-editions",
-    "blurb": "All three theatrical cuts on 35mm through the night, 558 minutes to Mount Doom. Two Saturdays to choose from.",
-    "tags": [
-      "all-nighter",
-      "marathon",
-      "35mm"
-    ],
-    "price": "from £20"
-  },
-  {
     "id": "mouchette-close-up",
     "title": "Mouchette",
     "venue": "Close-Up Film Centre",
@@ -420,75 +267,6 @@
     "tags": [
       "bresson",
       "arthouse"
-    ],
-    "price": null
-  },
-  {
-    "id": "ahmed-residency-oto",
-    "title": "Ahmed: Four-Day Residency",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-09",
-    "endDate": "2026-12-12",
-    "time": null,
-    "url": "https://www.cafeoto.co.uk/events/ahmed-four-day-residency-26/",
-    "blurb": "Pat Thomas, Antonin Gerbal, Joel Grip and Seymour Wright across four consecutive nights. Improvised jazz with a serious rhythm section and no obvious escape routes.",
-    "tags": [
-      "free-jazz",
-      "improv",
-      "residency"
-    ],
-    "price": null
-  },
-  {
-    "id": "billie-marten-union-chapel",
-    "title": "Billie Marten",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-12-11",
-    "endDate": null,
-    "time": "18:30",
-    "url": "https://unionchapel.org.uk/whats-on/billie-marten",
-    "blurb": "Hushed, pastoral folk with a dry streak, in a room built for exactly that.",
-    "tags": [
-      "folk",
-      "singer-songwriter",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "gothique-dracula-kim-newman-cinema-museum",
-    "title": "Gothique: Dracula (1973) + They Have Changed Their Face, intro by Kim Newman",
-    "venue": "The Cinema Museum",
-    "scene": "cinema",
-    "date": "2026-12-11",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://cinemamuseum.org.uk/scheduled/dracula-1973-and-they-have-changed-their-face-1971-introduced-by-kim-newman/",
-    "blurb": "Two deep cut Draculas: a stagey Canadian TV version and an Italian capitalist vampire allegory with Adolfo Celi. Kim Newman explains.",
-    "tags": [
-      "horror",
-      "cult",
-      "double-bill",
-      "rare"
-    ],
-    "price": "£8"
-  },
-  {
-    "id": "loading-ica",
-    "title": "Loading...",
-    "venue": "ICA",
-    "scene": "words",
-    "date": "2026-12-11",
-    "endDate": "2026-12-13",
-    "time": null,
-    "url": "https://www.ica.art/talks/loading",
-    "blurb": "Three days of talks, performances, readings, screenings and music about the future of art, culture and institutions.",
-    "tags": [
-      "talks",
-      "performance",
-      "institutions"
     ],
     "price": null
   },
@@ -526,90 +304,6 @@
     "price": null
   },
   {
-    "id": "christmas-pyjama-party-pcc",
-    "title": "Christmas Pyjama Party",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-12-12",
-    "endDate": null,
-    "time": "23:00",
-    "url": "https://princecharlescinema.com/film/8606283/christmas-pyjama-party",
-    "blurb": "Muppet Christmas Carol, Elf, Home Alone, Gremlins and Die Hard overnight, nightwear strongly encouraged. 16+.",
-    "tags": [
-      "all-nighter",
-      "marathon",
-      "christmas"
-    ],
-    "price": "from £20"
-  },
-  {
-    "id": "curved-pitch-taresa-oto",
-    "title": "Curved Pitch presents: Taresa Fernandes, I Hope You Change",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-12",
-    "endDate": null,
-    "time": "14:00",
-    "url": "https://www.cafeoto.co.uk/events/curved-pitch-presents-taresa-fernandes/",
-    "blurb": "An afternoon LP listening session with film and conversation hosted by Elisa Tavares. Free, but book ahead.",
-    "tags": [
-      "listening",
-      "film",
-      "talk"
-    ],
-    "price": "free"
-  },
-  {
-    "id": "marginal-consort-oto",
-    "title": "LCMF 2026: Marginal Consort",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-12",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://www.cafeoto.co.uk/events/offsite-marginal-consort/",
-    "blurb": "The London Contemporary Music Festival offsite brings Marginal Consort to OTO. Long-running improvising collective, tickets via Ticket Tailor.",
-    "tags": [
-      "experimental",
-      "industrial",
-      "festival"
-    ],
-    "price": "£27 (£15 members)"
-  },
-  {
-    "id": "weathering-with-you-rio",
-    "title": "Japanese Film Club: Weathering With You",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-12",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=2891306",
-    "blurb": "Shinkai rain-soaked anime in the monthly Japanese Film Club.",
-    "tags": [
-      "anime",
-      "film-club"
-    ],
-    "price": null
-  },
-  {
-    "id": "mandala-of-mr-o-close-up",
-    "title": "Mandala of Mr O",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-12",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/mandala-of-mr-o/",
-    "blurb": "The middle part of the Mr O trilogy, continuing the season that started with Portrait of Mr O.",
-    "tags": [
-      "experimental",
-      "season",
-      "documentary"
-    ],
-    "price": null
-  },
-  {
     "id": "company-2026-oto",
     "title": "COMPANY 2026 (for Derek Bailey)",
     "venue": "Cafe OTO",
@@ -625,57 +319,6 @@
       "tribute"
     ],
     "price": "£20 (£18 adv)"
-  },
-  {
-    "id": "evan-parker-matinee-oto",
-    "title": "Evan Parker Matinee Residency: Trio Improvisations",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-13",
-    "endDate": null,
-    "time": "14:00",
-    "url": "https://www.cafeoto.co.uk/events/evan-parker-matinee-residency-4/",
-    "blurb": "Evan Parker, Pat Thomas and Thurston Moore in an afternoon trio. Sold out at last check, waiting list only.",
-    "tags": [
-      "improv",
-      "saxophone",
-      "sold-out"
-    ],
-    "price": "sold out"
-  },
-  {
-    "id": "londisn16-homemade-rio",
-    "title": "LONDISN16 presents Homemade / A Good Question",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-13",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3118688",
-    "blurb": "A local filmmakers' showcase from the LONDISN16 collective, the Rio doing what independent neighbourhood cinemas are for.",
-    "tags": [
-      "shorts",
-      "local",
-      "showcase"
-    ],
-    "price": null
-  },
-  {
-    "id": "guzman-landscape-trilogy-close-up",
-    "title": "Patricio Guzmán: The Trilogy of Landscape and Memory",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-13",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/patricio-guzm-n-the-trilogy-of-landscape-and-memory/",
-    "blurb": "Nostalgia for the Light, The Pearl Button and The Cordillera of Dreams in one sitting, as a tribute to Guzmán.",
-    "tags": [
-      "documentary",
-      "chile",
-      "marathon"
-    ],
-    "price": null
   },
   {
     "id": "elizabeth-david-exile-warburg",
@@ -944,6 +587,57 @@
       "bar"
     ],
     "price": "free"
+  },
+  {
+    "id": "death-is-not-the-end-oto",
+    "title": "OTO BAR with Death Is Not The End (DJ)",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-29",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://cafeoto.co.uk/events/death-is-not-the-end-dec-2026/",
+    "blurb": "Free selections in the OTO bar, for those who have not yet had enough of the week between Christmas and New Year.",
+    "tags": [
+      "dj",
+      "bar",
+      "free"
+    ],
+    "price": "free"
+  },
+  {
+    "id": "time-is-away-oto",
+    "title": "OTO BAR with Time is Away (DJ)",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-30",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://cafeoto.co.uk/events/oto-bar-time-is-away-dec-26/",
+    "blurb": "Another free night at the bar with a guest DJ, soundtracking the dead days of the year.",
+    "tags": [
+      "dj",
+      "bar",
+      "free"
+    ],
+    "price": "free"
+  },
+  {
+    "id": "nye-tlc23-oto",
+    "title": "Cafe OTO x TLC23: Nkisi + The Landing Strip + Adam Christensen + Blood of Aza + TLC23 DJs",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2026-12-31",
+    "endDate": "2027-01-01",
+    "time": "20:30",
+    "url": "https://cafeoto.co.uk/events/nye-cafe-oto-x-tlc23/",
+    "blurb": "A New Year's Eve that actually has a lineup, with Nkisi headlining a bill of club-adjacent oddness running until 3am.",
+    "tags": [
+      "club",
+      "electronic",
+      "nye"
+    ],
+    "price": "£25 (£20 adv)"
   },
   {
     "id": "hot-house-lrb",
