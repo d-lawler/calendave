@@ -137,40 +137,6 @@
     "price": "free"
   },
   {
-    "id": "eyes-wide-shut-35mm-pcc",
-    "title": "Eyes Wide Shut on 35mm",
-    "venue": "Prince Charles Cinema",
-    "scene": "cinema",
-    "date": "2026-11-02",
-    "endDate": "2026-12-16",
-    "time": null,
-    "url": "https://princecharlescinema.com/film/14138710/eyes-wide-shut",
-    "blurb": "Kubrick's last and most Christmassy film on 35mm, scattered through November and December. The password is Fidelio.",
-    "tags": [
-      "35mm",
-      "kubrick",
-      "christmas"
-    ],
-    "price": "£11.50"
-  },
-  {
-    "id": "pereda-season-ica",
-    "title": "Between the Lines: Films by Nicolás Pereda",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-11-11",
-    "endDate": "2026-12-17",
-    "time": null,
-    "url": "https://www.ica.art/films/pereda",
-    "blurb": "A run of the Mexican director's oblique, deadpan, genre-bending features.",
-    "tags": [
-      "mexican",
-      "arthouse",
-      "season"
-    ],
-    "price": null
-  },
-  {
     "id": "andrius-arutiunian-they-tried-to-count-us-hayward",
     "title": "Andrius Arutiunian: They Tried to Count Us",
     "venue": "Hayward Gallery, HENI Project Space",
@@ -238,23 +204,6 @@
     "price": null
   },
   {
-    "id": "off-circuit-mirage-ica",
-    "title": "Off-Circuit (UK Premiere): Mirage + Q&A",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-12-04",
-    "endDate": "2026-12-16",
-    "time": null,
-    "url": "https://www.ica.art/films/off-circuit-mirage",
-    "blurb": "Bingham Bryant's second feature, with a Q&A and a programme of his early work including the UK premiere of For The Plasma.",
-    "tags": [
-      "indie",
-      "premiere",
-      "talk"
-    ],
-    "price": null
-  },
-  {
     "id": "mouchette-close-up",
     "title": "Mouchette",
     "venue": "Close-Up Film Centre",
@@ -283,140 +232,6 @@
     "tags": [
       "parajanov",
       "arthouse"
-    ],
-    "price": null
-  },
-  {
-    "id": "recherche-medee-ica",
-    "title": "Off-Circuit: Recherche Médée + Q&A (UK Premiere)",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-12-11",
-    "endDate": "2026-12-17",
-    "time": null,
-    "url": "https://www.ica.art/films/off-circuit-recherche-medee",
-    "blurb": "Mathilde Girard and friends read Heiner Müller's Medea Material aloud around kitchen tables, and the myth drifts into talk of love and parenthood. Girard attends the opening night Q&A.",
-    "tags": [
-      "experimental",
-      "documentary",
-      "uk-premiere"
-    ],
-    "price": null
-  },
-  {
-    "id": "company-2026-oto",
-    "title": "COMPANY 2026 (for Derek Bailey)",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-13",
-    "endDate": "2026-12-14",
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/company-2026-for-derek-bailey/",
-    "blurb": "Derek Bailey's ad-hoc improvising collective revived for two nights, with John Butcher, Alexander Hawkins, Mark Wastell and others, and Stewart Lee as compère.",
-    "tags": [
-      "improv",
-      "free-improvisation",
-      "tribute"
-    ],
-    "price": "£20 (£18 adv)"
-  },
-  {
-    "id": "elizabeth-david-exile-warburg",
-    "title": "Elizabeth David and ... Exile",
-    "venue": "The Warburg Institute",
-    "scene": "words",
-    "date": "2026-12-14",
-    "endDate": null,
-    "time": "19:00",
-    "url": "https://warburg.sas.ac.uk/news-events/events/elizabeth-david-exile-claudia-roden-yasmine-seale",
-    "blurb": "Claudia Roden and Yasmine Seale on food, displacement and the cookery writer, presented by the LRB.",
-    "tags": [
-      "food",
-      "talk",
-      "history"
-    ],
-    "price": null
-  },
-  {
-    "id": "nick-collins-dark-from-light-close-up",
-    "title": "Nick Collins: Dark from Light + Q&A",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-14",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/experimental-cinema/nick-collins-dark-from-light/",
-    "blurb": "An experimental cinema evening with the filmmaker present for questions.",
-    "tags": [
-      "experimental",
-      "artist-film",
-      "talk"
-    ],
-    "price": null
-  },
-  {
-    "id": "its-a-wonderful-life-rio",
-    "title": "Classic Matinee: It's a Wonderful Life",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-14",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=251909",
-    "blurb": "The seasonal Capra, in a Dalston matinee slot for those who like their sentiment in a proper cinema.",
-    "tags": [
-      "classic",
-      "christmas"
-    ],
-    "price": null
-  },
-  {
-    "id": "london-sacred-harp-oto",
-    "title": "London Sacred Harp",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-15",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/london-sacred-harp-dec-2026/",
-    "blurb": "Shape-note hymn singing with no audience, just a hollow square of voices going at full volume. Participation is the point.",
-    "tags": [
-      "folk",
-      "choral",
-      "participatory"
-    ],
-    "price": "£14 (£12 adv)"
-  },
-  {
-    "id": "sly-family-drone-meat-strap-oto",
-    "title": "Sly & The Family Drone + Meat Strap",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-16",
-    "endDate": null,
-    "time": "19:30",
-    "url": "https://www.cafeoto.co.uk/events/sly-the-family-drone-meat-strap/",
-    "blurb": "Communal noise rituals from Sly & The Family Drone, which tend to end with the audience playing something. Meat Strap supply the warm-up.",
-    "tags": [
-      "noise",
-      "improv",
-      "live"
-    ],
-    "price": "£17 (£15 adv)"
-  },
-  {
-    "id": "bell-book-candle-rio",
-    "title": "Pink Palace: Bell, Book and Candle",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-17",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3061039",
-    "blurb": "Kim Novak as a Greenwich Village witch in the Rio's Pink Palace strand of camp classics.",
-    "tags": [
-      "camp",
-      "classic"
     ],
     "price": null
   },
@@ -471,6 +286,23 @@
     "price": null
   },
   {
+    "id": "muppet-christmas-carol-crafts-rio",
+    "title": "The Muppet Christmas Carol + All Ages Crafts",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-19",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=1885002",
+    "blurb": "Michael Caine versus a felt Marley, with glue and glitter for the small. Flawless.",
+    "tags": [
+      "christmas",
+      "family",
+      "muppets"
+    ],
+    "price": null
+  },
+  {
     "id": "mr-o-book-of-the-dead-close-up",
     "title": "Mr O's Book of the Dead",
     "venue": "Close-Up Film Centre",
@@ -484,6 +316,23 @@
       "experimental",
       "season",
       "documentary"
+    ],
+    "price": null
+  },
+  {
+    "id": "nightmare-before-christmas-crafts-rio",
+    "title": "Cosy Crafts: The Nightmare Before Christmas",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2026-12-20",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3249478",
+    "blurb": "Burton's stop-motion Halloween-Christmas mash-up with crafts, for those who like their festivities a bit gothic.",
+    "tags": [
+      "christmas",
+      "animation",
+      "family"
     ],
     "price": null
   },
@@ -640,6 +489,72 @@
     "price": "£25 (£20 adv)"
   },
   {
+    "id": "earworm-new-years-noise-oto",
+    "title": "Earworm presents New Year's Noise: Feghoots + Lucia H. Chung / James Shearman + Amberant",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2027-01-01",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/earworm-new-years-noise-2027/",
+    "blurb": "A hungover first day of the year handled correctly: with a bill of noise and improvised duos.",
+    "tags": [
+      "noise",
+      "improv",
+      "experimental"
+    ],
+    "price": "£10 (£8 adv)"
+  },
+  {
+    "id": "emerging-london-ica",
+    "title": "Emerging London",
+    "venue": "ICA",
+    "scene": "cinema",
+    "date": "2027-01-01",
+    "endDate": "2027-03-01",
+    "time": null,
+    "url": "https://www.ica.art/emerging-london/emerging-london",
+    "blurb": "A two-month ICA season of new London work.",
+    "tags": [
+      "season",
+      "new-work"
+    ],
+    "price": null
+  },
+  {
+    "id": "colin-webster-large-ensemble-oto",
+    "title": "Colin Webster Large Ensemble",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2027-01-02",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/colin-webster-large-ensemble-2027/",
+    "blurb": "The saxophonist convenes a big band of free improvisers, which is as loud and as loose as that sounds.",
+    "tags": [
+      "free-jazz",
+      "improv",
+      "large-ensemble"
+    ],
+    "price": "£14 (£12 adv)"
+  },
+  {
+    "id": "present-tense-poetry-marathon-oto",
+    "title": "Present Tense x Cafe OTO: New Year Poetry & Performance Marathon",
+    "venue": "Cafe OTO",
+    "scene": "words",
+    "date": "2027-01-03",
+    "endDate": null,
+    "time": "18:00",
+    "url": "https://www.cafeoto.co.uk/events/present-tense-x-cafe-oto/",
+    "blurb": "An evening-long run of poets and performers to see the year in, sitting down.",
+    "tags": [
+      "poetry",
+      "performance"
+    ],
+    "price": "£12 (£10 adv)"
+  },
+  {
     "id": "hot-house-lrb",
     "title": "Sam Johnson-Schlee & Phineas Harper: Hot House",
     "venue": "London Review Bookshop",
@@ -672,6 +587,21 @@
       "emerging"
     ],
     "price": "£8.75"
+  },
+  {
+    "id": "jgrrey-ica",
+    "title": "JGrrey",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2027-01-15",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/live/jgrrey",
+    "blurb": "A live set at the ICA on the night CURRENTS opens upstairs.",
+    "tags": [
+      "live"
+    ],
+    "price": null
   },
   {
     "id": "safi-faye-barbican",
@@ -707,6 +637,23 @@
     "price": null
   },
   {
+    "id": "lsff-wacky-queers-rio",
+    "title": "LSFF: Wacky Queers + Q&A",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-24",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3279086",
+    "blurb": "A London Short Film Festival programme of gleefully odd queer shorts, with a Q&A.",
+    "tags": [
+      "shorts",
+      "queer",
+      "festival"
+    ],
+    "price": null
+  },
+  {
     "id": "short-film-about-killing-rio",
     "title": "Kino Polonia: A Short Film About Killing",
     "venue": "Rio Cinema",
@@ -720,6 +667,39 @@
       "kieslowski",
       "polish",
       "drama"
+    ],
+    "price": null
+  },
+  {
+    "id": "lsff-lo-budget-mayhem-rio",
+    "title": "LSFF: Lo-Budget Mayhem",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-25",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=1884927",
+    "blurb": "Shorts made on pocket money and sheer nerve, courtesy of London Short Film Festival.",
+    "tags": [
+      "shorts",
+      "diy",
+      "festival"
+    ],
+    "price": null
+  },
+  {
+    "id": "lsff-lonely-hour-rio",
+    "title": "LSFF: The Lonely Hour",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-26",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3279164",
+    "blurb": "A London Short Film Festival slot given over to solitude, in short form.",
+    "tags": [
+      "shorts",
+      "festival"
     ],
     "price": null
   },
@@ -756,6 +736,40 @@
     "price": "£10"
   },
   {
+    "id": "lsff-midnight-movies-rio",
+    "title": "LSFF: Midnight Movies",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-29",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3279176",
+    "blurb": "The festival's late-night shorts programme, presumably not for the squeamish.",
+    "tags": [
+      "shorts",
+      "midnight",
+      "festival"
+    ],
+    "price": null
+  },
+  {
+    "id": "lsff-wtf-rio",
+    "title": "LSFF: WTF?!",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-01-30",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3279179",
+    "blurb": "Short films that defy summary, which is the whole brief.",
+    "tags": [
+      "shorts",
+      "weird",
+      "festival"
+    ],
+    "price": null
+  },
+  {
     "id": "writing-woman-lrb",
     "title": "Julia Blackburn & Octavia Bright: A Writing Woman",
     "venue": "London Review Bookshop",
@@ -772,6 +786,38 @@
     "price": "£10"
   },
   {
+    "id": "browser-history-rio",
+    "title": "Browser History",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-02-06",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3210122",
+    "blurb": "A one-off screening at the Rio; see the listing for the details.",
+    "tags": [
+      "one-off"
+    ],
+    "price": null
+  },
+  {
+    "id": "men-like-me-rio",
+    "title": "Men Like Me: Trans Masc Shorts",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-02-07",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3377047",
+    "blurb": "Trans masc shorts for the International Transgender Film Festival's 30th anniversary.",
+    "tags": [
+      "shorts",
+      "trans",
+      "festival"
+    ],
+    "price": null
+  },
+  {
     "id": "philippine-cinema-barbican",
     "title": "Masterpieces of Philippine Cinema",
     "venue": "Barbican Cinema",
@@ -785,6 +831,72 @@
       "season",
       "philippines",
       "archive"
+    ],
+    "price": null
+  },
+  {
+    "id": "office-hours-paula-rego-lrb",
+    "title": "Anthony Rudolf & Gaby Wood: Office Hours in the Studio of Paula Rego",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-02-10",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/anthony-rudolf-gaby-wood-office-hours-in-the-studio-of-paula-rego-tickets-2006122929686",
+    "blurb": "Two writers on time spent in Paula Rego's studio, which promises more gossip and menace than the title lets on.",
+    "tags": [
+      "art",
+      "books",
+      "talk"
+    ],
+    "price": "£10"
+  },
+  {
+    "id": "in-the-round-charlie-osborne-ica",
+    "title": "In the Round: Charlie Osborne",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2027-02-11",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/live/in-the-round-charlie-osborne",
+    "blurb": "Charlie Osborne plays in the round at the ICA.",
+    "tags": [
+      "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "rocky-horror-shadow-cast-rio",
+    "title": "Queer Horror Nights: The Rocky Horror Picture Show with Shadow Cast",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-02-12",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=1742916",
+    "blurb": "The usual time warp, with a live shadow cast doing the heavy lifting.",
+    "tags": [
+      "cult",
+      "queer",
+      "participatory"
+    ],
+    "price": null
+  },
+  {
+    "id": "woubi-cheri-rio",
+    "title": "Woubi Cheri + Sando to Samantha",
+    "venue": "Rio Cinema",
+    "scene": "cinema",
+    "date": "2027-02-25",
+    "endDate": null,
+    "time": null,
+    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3377041",
+    "blurb": "A double bill for the International Transgender Film Festival's 30th anniversary.",
+    "tags": [
+      "trans",
+      "documentary",
+      "festival"
     ],
     "price": null
   }
