@@ -86,23 +86,6 @@
     "price": "free"
   },
   {
-    "id": "sturtevant-eat-the-outside-raven-row",
-    "title": "Sturtevant: Eat the Outside to Light Up the Inside",
-    "venue": "Raven Row",
-    "scene": "art",
-    "date": "2026-10-15",
-    "endDate": "2026-12-20",
-    "time": null,
-    "url": "https://www.artrabbit.com/events/sturtevant-eat-the-outside-to-light-up-the-inside",
-    "blurb": "The first UK institutional show since her death: a room of Warhols that aren't Warhols, rare Krazy Kat drawings and a cutout moon to sit on. Repetition as the most radical gesture in the room.",
-    "tags": [
-      "exhibition",
-      "conceptual",
-      "appropriation"
-    ],
-    "price": null
-  },
-  {
     "id": "billy-wilder-season-bfi-southbank",
     "title": "Almost Perfect: The Films of Billy Wilder",
     "venue": "BFI Southbank",
@@ -187,29 +170,12 @@
     "price": "£18.50"
   },
   {
-    "id": "jean-francois-stevenin-season-ica",
-    "title": "Jean-Francois Stevenin: Jurassic Man",
-    "venue": "ICA",
-    "scene": "cinema",
-    "date": "2026-12-02",
-    "endDate": "2026-12-19",
-    "time": null,
-    "url": "https://www.ica.art/films/jean-francois-stevenin-jurassic-man",
-    "blurb": "The French character actor's own small, wild run of directing work, rarely screened in the UK.",
-    "tags": [
-      "director-season",
-      "french",
-      "rare"
-    ],
-    "price": null
-  },
-  {
     "id": "mouchette-close-up",
     "title": "Mouchette",
     "venue": "Close-Up Film Centre",
     "scene": "cinema",
-    "date": "2026-12-07",
-    "endDate": "2026-12-31",
+    "date": "2026-12-21",
+    "endDate": "2026-12-21",
     "time": null,
     "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/mouchette",
     "blurb": "Bresson's bleakest girl, filtered through a Histoires du cinema programme that runs all month.",
@@ -224,7 +190,7 @@
     "title": "Shadows of Forgotten Ancestors",
     "venue": "Close-Up Film Centre",
     "scene": "cinema",
-    "date": "2026-12-11",
+    "date": "2026-12-21",
     "endDate": "2026-12-30",
     "time": null,
     "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/shadows-of-forgotten-ancestors",
@@ -232,107 +198,6 @@
     "tags": [
       "parajanov",
       "arthouse"
-    ],
-    "price": null
-  },
-  {
-    "id": "dj-scotch-egg-residency-oto",
-    "title": "Baba Yaga's Hut: DJ Scotch Egg Residency",
-    "venue": "Cafe OTO",
-    "scene": "music",
-    "date": "2026-12-18",
-    "endDate": "2026-12-20",
-    "time": null,
-    "url": "https://www.cafeoto.co.uk/events/baba-yagas-hut-dj-scotch-egg-2026/",
-    "blurb": "Three days of DJ Scotch Egg, the gabber-meets-8-bit chaos merchant, installed in OTO.",
-    "tags": [
-      "electronic",
-      "residency",
-      "chiptune"
-    ],
-    "price": null
-  },
-  {
-    "id": "unthanks-in-winter-union-chapel",
-    "title": "The Unthanks in Winter: Evening",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-12-19",
-    "endDate": null,
-    "time": "19:15",
-    "url": "https://unionchapel.org.uk/whats-on/the-unthanks-in-winter-evening",
-    "blurb": "Northumbrian folk sisters turning out their usual wintry, unhurried, faintly eerie seasonal set.",
-    "tags": [
-      "folk",
-      "winter",
-      "live"
-    ],
-    "price": null
-  },
-  {
-    "id": "unthanks-winter-matinee-union-chapel",
-    "title": "The Unthanks in Winter: Matinee",
-    "venue": "Union Chapel",
-    "scene": "music",
-    "date": "2026-12-19",
-    "endDate": null,
-    "time": "15:00",
-    "url": "https://unionchapel.org.uk/whats-on/the-unthanks-in-winter-matinee",
-    "blurb": "The matinee edition of the Unthanks' annual winter ritual, Northumbrian folk sung beneath the chapel's rafters for those who prefer to be home by dark.",
-    "tags": [
-      "folk",
-      "seasonal"
-    ],
-    "price": null
-  },
-  {
-    "id": "muppet-christmas-carol-crafts-rio",
-    "title": "The Muppet Christmas Carol + All Ages Crafts",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-19",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=1885002",
-    "blurb": "Michael Caine versus a felt Marley, with glue and glitter for the small. Flawless.",
-    "tags": [
-      "christmas",
-      "family",
-      "muppets"
-    ],
-    "price": null
-  },
-  {
-    "id": "mr-o-book-of-the-dead-close-up",
-    "title": "Mr O's Book of the Dead",
-    "venue": "Close-Up Film Centre",
-    "scene": "cinema",
-    "date": "2026-12-20",
-    "endDate": null,
-    "time": null,
-    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/the-mr-o-trilogy/mr-o-s-book-of-the-dead/",
-    "blurb": "The closing film of the Mr O trilogy.",
-    "tags": [
-      "experimental",
-      "season",
-      "documentary"
-    ],
-    "price": null
-  },
-  {
-    "id": "nightmare-before-christmas-crafts-rio",
-    "title": "Cosy Crafts: The Nightmare Before Christmas",
-    "venue": "Rio Cinema",
-    "scene": "cinema",
-    "date": "2026-12-20",
-    "endDate": null,
-    "time": null,
-    "url": "https://riocinema.org.uk/Rio.dll/WhatsOn?f=3249478",
-    "blurb": "Burton's stop-motion Halloween-Christmas mash-up with crafts, for those who like their festivities a bit gothic.",
-    "tags": [
-      "christmas",
-      "animation",
-      "family"
     ],
     "price": null
   },
@@ -370,6 +235,38 @@
     "price": "£10"
   },
   {
+    "id": "double-bills-ica",
+    "title": "ICA Double Bills",
+    "venue": "ICA",
+    "scene": "cinema",
+    "date": "2026-12-21",
+    "endDate": "2026-12-23",
+    "time": null,
+    "url": "https://www.ica.art/films/double-bills",
+    "blurb": "Pairings of cult favourites, underseen gems and rediscovered classics, for the last days before Christmas.",
+    "tags": [
+      "double-bill",
+      "cult"
+    ],
+    "price": null
+  },
+  {
+    "id": "stranger-than-paradise-close-up",
+    "title": "Stranger Than Paradise",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-21",
+    "endDate": "2026-12-31",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/stranger-than-paradise/",
+    "blurb": "Jarmusch's deadpan road movie, in Soho's film library.",
+    "tags": [
+      "jarmusch",
+      "indie"
+    ],
+    "price": null
+  },
+  {
     "id": "black-christmas-song-cycle-oto",
     "title": "Art Terry's Black Christmas Song Cycle",
     "venue": "Cafe OTO",
@@ -385,6 +282,22 @@
       "experimental"
     ],
     "price": "£16 (£14 adv)"
+  },
+  {
+    "id": "la-dolce-vita-close-up",
+    "title": "La dolce vita",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-22",
+    "endDate": "2026-12-29",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/la-dolce-vita/",
+    "blurb": "Fellini's Rome, for those avoiding Christmas telly.",
+    "tags": [
+      "fellini",
+      "classic"
+    ],
+    "price": null
   },
   {
     "id": "japan-blues-oto",
@@ -436,6 +349,22 @@
       "bar"
     ],
     "price": "free"
+  },
+  {
+    "id": "yi-yi-close-up",
+    "title": "Yi Yi",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2026-12-28",
+    "endDate": "2026-12-31",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/histoires-du-cinema/yi-yi/",
+    "blurb": "Edward Yang's family epic, three hours well spent.",
+    "tags": [
+      "edward-yang",
+      "taiwan"
+    ],
+    "price": null
   },
   {
     "id": "death-is-not-the-end-oto",
@@ -522,6 +451,38 @@
     "price": null
   },
   {
+    "id": "koker-trilogy-close-up",
+    "title": "The Koker Trilogy",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-01",
+    "endDate": "2027-01-31",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/the-koker-trilogy/",
+    "blurb": "Kiarostami's linked trilogy, shown across January.",
+    "tags": [
+      "kiarostami",
+      "iran"
+    ],
+    "price": null
+  },
+  {
+    "id": "paris-texas-close-up",
+    "title": "Paris, Texas",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-01",
+    "endDate": "2027-01-29",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/paris-texas/",
+    "blurb": "Wenders and Ry Cooder's desert melancholy.",
+    "tags": [
+      "wenders",
+      "road-movie"
+    ],
+    "price": null
+  },
+  {
     "id": "colin-webster-large-ensemble-oto",
     "title": "Colin Webster Large Ensemble",
     "venue": "Cafe OTO",
@@ -539,6 +500,38 @@
     "price": "£14 (£12 adv)"
   },
   {
+    "id": "wheel-of-fortune-close-up",
+    "title": "Wheel of Fortune and Fantasy",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-02",
+    "endDate": "2027-01-18",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/wheel-of-fortune-and-fantasy/",
+    "blurb": "Hamaguchi's three-part chamber piece about chance and desire.",
+    "tags": [
+      "hamaguchi",
+      "japan"
+    ],
+    "price": null
+  },
+  {
+    "id": "pigsty-close-up",
+    "title": "Pigsty",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-02",
+    "endDate": "2027-01-25",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/pigsty/",
+    "blurb": "Pasolini at his most grimly allegorical.",
+    "tags": [
+      "pasolini",
+      "italy"
+    ],
+    "price": null
+  },
+  {
     "id": "present-tense-poetry-marathon-oto",
     "title": "Present Tense x Cafe OTO: New Year Poetry & Performance Marathon",
     "venue": "Cafe OTO",
@@ -553,6 +546,87 @@
       "performance"
     ],
     "price": "£12 (£10 adv)"
+  },
+  {
+    "id": "querelle-close-up",
+    "title": "Querelle",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-03",
+    "endDate": "2027-01-11",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/querelle/",
+    "blurb": "Fassbinder's last film, all sets and sailors.",
+    "tags": [
+      "fassbinder",
+      "queer"
+    ],
+    "price": null
+  },
+  {
+    "id": "solaris-close-up",
+    "title": "Solaris",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-03",
+    "endDate": "2027-01-24",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/solaris/",
+    "blurb": "Tarkovsky's slow space brooding.",
+    "tags": [
+      "tarkovsky",
+      "sci-fi"
+    ],
+    "price": null
+  },
+  {
+    "id": "alice-purton-fargions-oto",
+    "title": "Alice Purton + Tim Parkinson + The Fargions",
+    "venue": "Cafe OTO",
+    "scene": "music",
+    "date": "2027-01-04",
+    "endDate": null,
+    "time": "19:30",
+    "url": "https://www.cafeoto.co.uk/events/alice-purton-tim-parkinson-the-fargions/",
+    "blurb": "A new-year bill of quiet, exacting new music, with a cast of players including Clare Spollen and Angharad Davies. Expect patience.",
+    "tags": [
+      "new-music",
+      "experimental",
+      "ensemble"
+    ],
+    "price": "£12 (£10 adv)"
+  },
+  {
+    "id": "born-in-flames-close-up",
+    "title": "Born in Flames",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-07",
+    "endDate": "2027-01-29",
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2027/histoires-du-cinema/born-in-flames/",
+    "blurb": "Lizzie Borden's feminist sci-fi agitprop.",
+    "tags": [
+      "feminist",
+      "sci-fi"
+    ],
+    "price": null
+  },
+  {
+    "id": "visible-justice-1948-ica",
+    "title": "Visible Justice: 1948, The Colonial Present",
+    "venue": "ICA",
+    "scene": "words",
+    "date": "2027-01-12",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/talks/visible-justice-1948-the-colonial-present",
+    "blurb": "A talk at the ICA tying 1948 to the colonial present. Check the page for the line-up.",
+    "tags": [
+      "talk",
+      "politics"
+    ],
+    "price": null
   },
   {
     "id": "hot-house-lrb",
@@ -600,6 +674,22 @@
     "blurb": "A live set at the ICA on the night CURRENTS opens upstairs.",
     "tags": [
       "live"
+    ],
+    "price": null
+  },
+  {
+    "id": "jayne-parker-cage-close-up",
+    "title": "Jayne Parker (and John Cage): Film Music",
+    "venue": "Close-Up Film Centre",
+    "scene": "cinema",
+    "date": "2027-01-18",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.closeupfilmcentre.com/film_programmes/2026/experimental-cinema/jayne-parker-and-john-cage-film-music/",
+    "blurb": "Experimental film and Cage in one evening.",
+    "tags": [
+      "experimental",
+      "john-cage"
     ],
     "price": null
   },
@@ -736,6 +826,22 @@
     "price": "£10"
   },
   {
+    "id": "book-club-how-to-make-a-woman-ica",
+    "title": "ICA Book Club: How to Make a Woman",
+    "venue": "ICA",
+    "scene": "words",
+    "date": "2027-01-28",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/bookshop/ica-book-club-how-to-make-a-woman",
+    "blurb": "The ICA book club takes on Marie Darrieussecq's How to Make a Woman.",
+    "tags": [
+      "books",
+      "club"
+    ],
+    "price": null
+  },
+  {
     "id": "lsff-midnight-movies-rio",
     "title": "LSFF: Midnight Movies",
     "venue": "Rio Cinema",
@@ -835,6 +941,22 @@
     "price": null
   },
   {
+    "id": "jon-day-pilgrims-castle-lrb",
+    "title": "Jon Day: The Pilgrim's Castle",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-02-09",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/jon-day-the-pilgrims-castle-tickets-2006918327743",
+    "blurb": "Jon Day on his new book, in the bookshop basement, with wine and folding chairs.",
+    "tags": [
+      "books",
+      "talk"
+    ],
+    "price": "£10"
+  },
+  {
     "id": "office-hours-paula-rego-lrb",
     "title": "Anthony Rudolf & Gaby Wood: Office Hours in the Studio of Paula Rego",
     "venue": "London Review Bookshop",
@@ -884,6 +1006,22 @@
     "price": null
   },
   {
+    "id": "pulse-zein-majali-ica",
+    "title": "PULSE: Zein Majali",
+    "venue": "ICA",
+    "scene": "music",
+    "date": "2027-02-18",
+    "endDate": null,
+    "time": null,
+    "url": "https://www.ica.art/talks/pulse-zein-majali",
+    "blurb": "Audiovisual work Swarm from Zein Majali, in the ICA's PULSE series.",
+    "tags": [
+      "audiovisual",
+      "experimental"
+    ],
+    "price": null
+  },
+  {
     "id": "woubi-cheri-rio",
     "title": "Woubi Cheri + Sando to Samantha",
     "venue": "Rio Cinema",
@@ -899,5 +1037,21 @@
       "festival"
     ],
     "price": null
+  },
+  {
+    "id": "astralabe-lrb",
+    "title": "Daisy Lafarge & Emily LaBarge: Astralabe",
+    "venue": "London Review Bookshop",
+    "scene": "words",
+    "date": "2027-02-25",
+    "endDate": null,
+    "time": "19:00",
+    "url": "https://www.eventbrite.co.uk/e/daisy-lafarge-emily-labarge-astralabe-tickets-2006919435055",
+    "blurb": "Two writers in conversation about Astralabe, for people who read the footnotes.",
+    "tags": [
+      "books",
+      "talk"
+    ],
+    "price": "£10"
   }
 ]
